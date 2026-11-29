@@ -1,0 +1,18 @@
+Parameter_ID,Parameter_Name,Units,Base_Value,Sweep_Values,Data_Class,Engineering_Rationale
+S01,Solar Irradiance (GHI Multiplier),x Base (4.92 kWh/m2/d),1.00 (4.92 kWh/m2/d),"0.80, 0.90, 1.00, 1.10, 1.20",[SECONDARY DATA],Covers heavy Delhi smog/monsoon anomaly (-20%) to clear-sky years (+20%)
+S02,Wind Speed (Hub-Height Multiplier),x Base (3.68 m/s @ 42m),1.00 (3.68 m/s),"0.70, 0.85, 1.00, 1.25, 1.50, 2.00",[SECONDARY DATA],Tests urban wind break-even threshold up to 7.36 m/s coastal-grade wind
+S03,Hotel Electricity Demand,x Base (6.185 GWh/yr),1.000 (6.185 GWh/yr),"0.887, 1.000, 1.150, 1.274, 1.489",[ENGINEERING ASSUMPTION],Synchronized exactly to Module 2 Sec 2.2 surrogate hotel uncertainty envelope
+S04,Electricity Tariff (NDMC/DERC HT),INR/kWh Blended,12.15 (Scenario B),"Scen A (10.96), Base-10%, Scen B (12.15), Scen C (13.96), Base+25% (15.19)",[SECONDARY DATA],"Synchronized to Module 1/2 NDMC/DERC Scenarios A, B, C + 25% escalation"
+S05,PV Capital Cost,INR/kWp,"42,000 ($497/kWp)","30000, 36000, 42000, 48000, 54000",[SECONDARY DATA],Spans utility-C&I bulk floor to complex heritage rooftop premium
+S06,Battery Capital Cost (DC Block),INR/kWh,"22,815 ($270/kWh)","12000, 17000, 22815, 28500, 34000",[SECONDARY DATA],Tests BNEF 2028 LFP cost-decline floor ($142/kWh) to small-C&I premium ($402/kWh)
+S07,Battery Lifetime (Calendar / Cycles),years,"15 yr (5,000 cyc)","8, 10, 12, 15, 20 yr",[SECONDARY DATA],Assesses Delhi ambient heat thermal degradation vs liquid-cooled LFP longevity
+S08,Battery DC Round-Trip Efficiency,%,92.0% (86.6% AC),"82%, 87%, 92%, 95%, 97%",[SECONDARY DATA],Evaluates LFP cell RTE sensitivity (AC-to-AC = DC_RTE * 0.97^2)
+S09,Battery SOC Window (Usable DoD),% SOC (% DoD),15-90% (75% DoD),"25-85% (60%), 20-85% (65%), 15-90% (75%), 10-90% (80%), 10-95% (85%)",[ENGINEERING ASSUMPTION],"Trade-off between usable peak-shaving capacity, islanding reserve & cycle life"
+S10,Pool-PHS Usable Water Volume,m^3,90.0 m^3,"25, 60, 90, 180, 500, 1000 m^3",[PROPOSED DESIGN],Spans Mod 2 Case 2 zero-amenity balance tank through Case 3 augmented multi-tank
+S11,Hydraulic Static Head (H_gross),m,40.0 m,"25, 32, 40, 48, 55 m",[ENGINEERING ASSUMPTION],Exact Module 1 Sec 3 elevation uncertainty envelope (roof to B2/B3 sump)
+S12,Pool-PHS Pump Hydraulic Efficiency,fraction,0.80 (80%),"0.68, 0.74, 0.80, 0.85, 0.88",[SECONDARY DATA],Off-BEP micro-centrifugal pump vs premium multistage SS impeller
+S13,Pool-PHS Turbine (PAT) Efficiency,fraction,0.74 (74%),"0.62, 0.68, 0.74, 0.80, 0.86",[SECONDARY DATA],Low-efficiency PAT part-load (62%) to bespoke micro-Pelton/Francis (86%)
+S14,Pool-PHS Overall Round-Trip Efficiency,%,43.9%,"35.0%, 43.9%, 55.0%, 68.0%, 78.0%",[CALCULATED/SIMULATED RESULT],Identifies exact 66.7% DERC Summer ToD break-even RTE threshold
+S15,Renewable Penetration / Rooftop Area Cap,kWp (m^2),"240 kWp (1,600 m^2)","120, 180, 240, 360, 450 (Canopy), 750, 1200 kWp",[ENGINEERING ASSUMPTION],Maps rooftop constraint through extended canopy (450 kWp) & surplus RE onset (>900 kWp)
+S16,Grid Outage Duration (Peak-Day Event),hours,0 h (Normal Grid),"0, 2, 4, 8, 12, 24 h (Jun 22, 14:00 IST start)",[ENGINEERING ASSUMPTION],"Evaluates DS3 critical-bus (185 kW) survival, backup DG fuel cost (INR 28.5/kWh) & min BESS for 0% unmet critical load"
+S17,Grid Carbon Emission Factor,tCO2/MWh,0.727 (CEA v20.0),"0.450, 0.600, 0.710, 0.727, 0.757, 0.860, 0.962",[SECONDARY DATA],Synchronized to Module 1 CEA v20.0/v21.0 & India grid decarbonization trajectory

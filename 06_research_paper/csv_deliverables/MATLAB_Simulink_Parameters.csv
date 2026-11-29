@@ -1,0 +1,73 @@
+Symbol,Parameter,Value,Units,Component,Tuning_Derivation_Method,Data_Class,Source
+V_LL_rms,Grid nominal line-to-line RMS voltage,415.0,V,AC_Grid,Indian 3-phase 4-wire LV commercial bus (stepped down from 11 kV NDMC HT),[SECONDARY DATA],CEA / IS 12360 / Mod 1
+f_grid,Nominal grid frequency,50.0,Hz,AC_Grid,Indian national grid nominal frequency,[SECONDARY DATA],CEA Connectivity Regs
+P_load_avg,Baseline hotel surrogate mean demand,706.00,kW,Hotel_Load,"6,184,561.34 kWh/yr / 8760 h (LF = 0.6305)",[CALCULATED/SIMULATED RESULT],Module 2 Locked Baseline
+P_load_peak,Baseline hotel annual peak demand,1119.83,kW,Hotel_Load,"Jun 22 19:00 IST (1,142.68 kVA @ PF=0.98 -> 1,200 kVA base CD)",[CALCULATED/SIMULATED RESULT],Module 2 Locked Baseline
+P_peak_shaved,DS3 peak-shaved utility grid demand,989.68,kW,Hotel_Load,"HPD peak-shaving cap -> 1,075 kVA contract demand",[CALCULATED/SIMULATED RESULT],Module 3 Locked DS3
+P_load_crit,Tier-1 Critical Hotel Bus A load,185.00,kW,Hotel_Load,26.20% of avg load; DS1 autonomy 1.51h / DS3 1.54h,[PROPOSED DESIGN],Module 3 Locked DS1-DS3
+V_dc_nom,Common DC bus nominal voltage,750.0,V,DC_Bus,Selected > V_dc_min_SPWM (677.69 V) with +10% swell SVPWM margin (ma=0.861),[PROPOSED DESIGN],Derived Eq. (1)-(3)
+V_dc_min_SPWM,Minimum SPWM DC bus voltage at 415 V,677.69,V,DC_Bus,Exact analytical bound: (2*sqrt(2)/sqrt(3)) * 415 V,[CALCULATED/SIMULATED RESULT],Analytical Eq. (1)
+V_dc_band,Normal DC bus regulation band (+/-3%),727.5-772.5,V,DC_Bus,Droop envelope 700-800 V; hardware UV/OV trip 660/830 V,[PROPOSED DESIGN],Section 1.2
+C_dc_bus,Common DC-link capacitor bank,16.0,mF,DC_Bus,Sized for <3% ripple under 10 ms half-cycle transient,[PROPOSED DESIGN],DC Link Energy Balance
+P_pv_rated,DS3 PV array nameplate DC capacity,240.13,kWp,PV_Array,9S x 46P = 414 x 580 Wp JKM580N-72HL4 N-Type TOPCon,[PROPOSED DESIGN],Module 3 Locked DS3
+P_pv_inv_ac,DS3 PV AC inverter rating (DC/AC=1.15),208.7,kW,PV_Array,240.0 kWp / 1.15 DC-AC ratio; inverter eff 98.3%,[PROPOSED DESIGN],Module 3 Locked DS3
+V_mp_arr,PV array MPP voltage at STC (9S),390.15,V,PV_Array,9 x 43.35 V; Voc_cold=494.3 V < 750 V DC bus (Boost D=0.480),[CALCULATED/SIMULATED RESULT],JKM580N-72HL4 Datasheet
+I_mp_arr,PV array MPP current at STC (46P),615.48,A,PV_Array,46 parallel strings x 13.38 A,[CALCULATED/SIMULATED RESULT],JKM580N-72HL4 Datasheet
+R_s_pv,PV module single-diode series resistance,0.1300,Ohm,PV_Array,Villalva et al. (2009) iterative STC MPP fit,[CALCULATED/SIMULATED RESULT],Villalva 2009 / Python Fit
+R_sh_pv,PV module single-diode shunt resistance,3469.9,Ohm,PV_Array,Villalva et al. (2009) iterative STC MPP fit,[CALCULATED/SIMULATED RESULT],Villalva 2009 / Python Fit
+f_sw_pv,PV Boost converter switching frequency,10.0,kHz,PV_Boost,Commercial Si-IGBT boost stage switching frequency,[ENGINEERING ASSUMPTION],Power Electronics Practice
+L_pv,PV Boost converter inductance,0.380,mH,PV_Boost,Sized for <=8% peak-to-peak inductor ripple at STC,[CALCULATED/SIMULATED RESULT],Derived Eq. (11)
+C_pv,PV Boost input decoupling capacitance,315.5,uF,PV_Boost,Sized for <=0.5% PV voltage ripple for IncCond stability,[CALCULATED/SIMULATED RESULT],Derived Eq. (11)
+P_wind_rated,DS3 Urban rooftop wind rated capacity,15.0,kW,Wind_PMSG,3 x 5.0 kW Aeolos-V H-Darrieus VAWT @ 42 m hub (conditional DS2/DS3),[PROPOSED DESIGN],Module 3 Locked DS2/DS3
+A_vawt,Single Aeolos-V 5 kW VAWT swept area,23.40,m^2,Wind_PMSG,Rotor D=4.5 m x Blade H=5.2 m (R=2.25 m); v_in/rat/out=2.5/11/25 m/s,[SECONDARY DATA],Aeolos-V 5 kW / Mod 3
+Cp_max_Heier,Heier/Simulink canonical peak Cp,0.4800,-,Wind_PMSG,Analytical peak @ lam=8.10; VAWT urban derated Cp_eff=0.255,[CALCULATED/SIMULATED RESULT],Heier / Mod 3 Derate 0.75
+K_opt_vawt,VAWT PMSG optimum-torque MPPT gain,1.1979,N*m*s^2/rad^2,Wind_PMSG,0.5*rho*A_vawt*R^3*Cp_eff/lam_opt^3 (lam_opt=3.2),[CALCULATED/SIMULATED RESULT],Derived Eq. (21)
+R_s_pmsg,VAWT direct-drive PMG stator resistance,0.650,Ohm,Wind_PMSG,5 kW 16-pole direct-drive surface-mounted PMG,[ENGINEERING ASSUMPTION],Simscape PMSG Reference
+L_dq_pmsg,VAWT PMG d-q synchronous inductance,11.00,mH,Wind_PMSG,Surface-mounted non-salient PMG (Ld = Lq),[ENGINEERING ASSUMPTION],Simscape PMSG Reference
+psi_f,VAWT PMG permanent magnet flux linkage,0.380,Wb,Wind_PMSG,Matched to direct-drive 5 kW VAWT rated EMF,[ENGINEERING ASSUMPTION],Simscape PMSG Reference
+E_bess_nom,DS3 LiFePO4 BESS nominal energy capacity,400.0,kWh,BESS,"2 x 200 kWh liquid-cooled C&I LFP racks (5,000 cyc @ 75% DoD)",[PROPOSED DESIGN],Module 3 Locked DS1-DS3
+P_bess_max,DS3 LiFePO4 BESS bidirectional PCS power,200.0,kW,BESS,0.5C (2-hr) continuous charge/discharge; PQ & GFM V/f capable,[PROPOSED DESIGN],Module 3 Locked DS1-DS3
+V_bat_nom,LiFePO4 battery pack nominal DC voltage,512.0,V,BESS,160S LiFePO4 rack @ 3.2 V/cell -> Q_nom = 781.25 Ah,[PROPOSED DESIGN],Commercial C&I BESS Rack
+Q_bat_nom,LiFePO4 pack nominal Ampere-hour capacity,781.25,Ah,BESS,"400,000 Wh / 512 V",[CALCULATED/SIMULATED RESULT],Derived Eq. (26)
+SOC_min_isl,Emergency islanding minimum SOC floor,15.0,%,BESS,Locked 15-90% DoD (300 kWh DC); avoids LFP low-V knee,[PROPOSED DESIGN],Module 3 & Section 4.4
+SOC_min_arb,Grid-connected arbitrage soft SOC floor,20.0,%,BESS,Reserves 5% (20 kWh) black-start headroom above 15% floor,[PROPOSED DESIGN],Section 4.4 Analysis
+SOC_max,Maximum permitted BESS SOC ceiling,90.0,%,BESS,Avoids >90% high-V knee & Delhi summer SEI degradation,[PROPOSED DESIGN],Module 3 & Section 4.4
+eta_bess_dc,LiFePO4 BESS DC round-trip efficiency,92.0,%,BESS,eta_c=eta_d=95.92%; with 97% PCS -> AC RTE = 86.56%,[SECONDARY DATA],Module 3 Locked BESS
+L_bat,Bidirectional Buck-Boost converter inductor,0.347,mH,BESS_Conv,Sized for <=12% peak-to-peak ripple at 10 kHz,[CALCULATED/SIMULATED RESULT],Derived Eq. (29)
+Kp_bat_i,BESS inner current loop proportional gain,0.00232,pu/A,BESS_Conv,Modulus Optimum tuned for f_bw_i = 800 Hz,[CALCULATED/SIMULATED RESULT],Section 4.3
+Ki_bat_i,BESS inner current loop integral gain,1.2064,pu/(A*s),BESS_Conv,Modulus Optimum integral reset,[CALCULATED/SIMULATED RESULT],Section 4.3
+Kp_bat_v,BESS outer DC-bus voltage loop P gain,6.5345,A/V,BESS_Conv,"Symmetrical Optimum (a_so=3, f_bw_v=65 Hz, PM=53.1 deg)",[CALCULATED/SIMULATED RESULT],Derived Eq. (30)
+Ki_bat_v,BESS outer DC-bus voltage loop I gain,889.58,A/(V*s),BESS_Conv,Symmetrical Optimum integral gain,[CALCULATED/SIMULATED RESULT],Derived Eq. (30)
+Pool_dims,Leela Palace 11th-floor infinity pool dims,25.0 x 9.0 x 1.20,m,Pool_PHS,Area = 225.0 m^2; Total static volume = 270.0 m^3 (theleela.com),[VERIFIED SITE DATA],Module 1 & 2 Verified
+dh_pool_max,Permissible overnight amenity drawdown,0.40,m,Pool_PHS,Maintains d_min = 0.80 m; V_usable = 90.0 m^3 (B3 sump 120 m^3),[ENGINEERING ASSUMPTION],Module 2 Locked Case 1
+H_gross,Nominal centroid-to-centroid static head,40.0,m,Pool_PHS,11th-floor rooftop pool to Basement B3 hygienic sump,[ENGINEERING ASSUMPTION],Module 2 Locked Case 1
+D_pipe_L,SS 316L riser diameter & equivalent length,0.150 / 55.0,m,Pool_PHS,"Q = 20.0 L/s, v = 1.1318 m/s (<1.5 m/s acoustic cap)",[PROPOSED DESIGN],Module 2 Locked Case 1
+h_loss_tot,Total Colebrook-White + minor head loss,0.7955,m,Pool_PHS,h_f=0.4038 m (f=0.01687) + h_m=0.3917 m (sumK=6.0),[CALCULATED/SIMULATED RESULT],Module 2 Exact Match
+H_turb_pump,Net generating / total pumping head,39.2045 / 40.7955,m,Pool_PHS,H_turb = H_gross - h_loss; H_pump = H_gross + h_loss,[CALCULATED/SIMULATED RESULT],Module 2 Exact Match
+E_phs_grav,Theoretical gravitational energy (rho=1000),9.8100,kWh,Pool_PHS,1000 * 9.81 * 90.0 * 40.0 / 3.6e6,[CALCULATED/SIMULATED RESULT],Module 2 Exact Match
+E_phs_out,Net electrical PAT output per cycle,6.2157,kWh,Pool_PHS,ODE=6.2158 kWh; E_in=14.1603 kWh (1.25 h),[CALCULATED/SIMULATED RESULT],Module 2 & 3 Exact Match
+P_phs_pump,Pool-PHS rated electrical pumping power,11.328,kW,Pool_PHS,"eta_p=0.80, eta_m=0.92, eta_vfd=0.96 (15 kW AFE VFD)",[CALCULATED/SIMULATED RESULT],Module 2 & 3 Exact Match
+P_phs_turb,Pool-PHS rated electrical PAT power,4.973,kW,Pool_PHS,"eta_PAT=0.74, eta_gen=0.91, eta_vfd=0.96",[CALCULATED/SIMULATED RESULT],Module 2 & 3 Exact Match
+eta_phs_rte,Pool-PHS overall electrical RTE,43.90,%,Pool_PHS,Exact Mod 2 analytical 43.90% (coupled ODE: 43.90%),[CALCULATED/SIMULATED RESULT],Module 2 & 3 Exact Match
+T_vfd_ramp,Pool-PHS VFD soft-ramp duration,15.0,s,Pool_PHS,Cuts SS 316L water-hammer surge from 126.9 m to 0.42 m,[PROPOSED DESIGN],Water-Hammer Eq. (35)
+S_vsc_rated,Interlinking bidirectional VSC rating,425.0,kVA,VSC_LCL,Covers 208.7 kW PV + 15 kW Wind + 200 kW BESS DC-bus transfer,[PROPOSED DESIGN],Synchronized DS3 VSC
+L1_lcl,VSC LCL filter inverter-side inductance,0.0997,mH,VSC_LCL,Liserre et al. (2005) for <=15% peak ripple at 10 kHz SVPWM,[CALCULATED/SIMULATED RESULT],Derived Eq. (54)
+Cf_lcl,VSC LCL filter capacitance (per phase Y),274.92,uF,VSC_LCL,3.5% of base reactive power (<5% IEEE limit),[CALCULATED/SIMULATED RESULT],Derived Eq. (54)
+L2_lcl,VSC LCL filter grid-side inductance,0.0399,mH,VSC_LCL,0.4 * L1 for IEEE 1547 Table 26 TRD < 5%,[CALCULATED/SIMULATED RESULT],Derived Eq. (54)
+f_res_lcl,VSC LCL filter resonant frequency,1798.8,Hz,VSC_LCL,"Verified strictly inside [500 Hz, 5000 Hz]",[CALCULATED/SIMULATED RESULT],Derived Eq. (55)
+Rd_lcl,VSC LCL passive damping resistance,0.1073,Ohm,VSC_LCL,1 / (3 * omega_res * Cf),[CALCULATED/SIMULATED RESULT],Derived Eq. (55)
+Kp_pll,DDSRF-PLL proportional gain,0.5768,rad/(s*V),DDSRF_PLL,"zeta = 0.707, wn = 2*pi*22 Hz (unbalanced hotel load resilient)",[CALCULATED/SIMULATED RESULT],Rodriguez et al. 2007
+Ki_pll,DDSRF-PLL integral gain,56.39,rad/(s^2*V),DDSRF_PLL,wn^2 / V_peak_ph,[CALCULATED/SIMULATED RESULT],Rodriguez et al. 2007
+ROCOF_T1_C2,Tier 1 standalone ROCOF trip (Cat II coord),2.20,Hz/s,Islanding,Strictly > 2.0 Hz/s IEEE 1547-2018 Cl. 6.5.2.5 Cat II ride-through,[PROPOSED DESIGN],IEEE 1547-2018 Cl. 6.5.2.5
+ROCOF_T1_C3,Tier 1 standalone ROCOF trip (Cat III coord),3.20,Hz/s,Islanding,Strictly > 3.0 Hz/s IEEE 1547-2018 Cl. 6.5.2.5 Cat III ride-through,[PROPOSED DESIGN],IEEE 1547-2018 Cl. 6.5.2.5
+ROCOF_T2,Tier 2 hybrid ROCOF threshold (AND dVUI),0.60,Hz/s,Islanding,AND-gated with dVUI > 1.0%; shrinks unbalanced NDZ to +/-4.8%,[PROPOSED DESIGN],Section 7.4 Hybrid Logic
+dVUI_T2,Tier 2 step Voltage Unbalance Index threshold,1.00,%,Islanding,Step above 1-s baseline (immune to <=2% IEC 61000-2-2 ambient),[PROPOSED DESIGN],Jang 2004 / Menon 2007
+V1_fault_blk,LVRT positive-sequence fault-block threshold,0.85,p.u.,Islanding,Blocks VUI false trip during external SLG faults (IEEE 1547 LVRT),[PROPOSED DESIGN],IEEE 1547-2018 Cl. 6.4
+T_isl_clear,Mandatory unintentional islanding clear limit,2.00,s,Islanding,IEEE 1547-2018 Cl. 8.1 & CEA India / BIS IS 16169 upper limit,[SECONDARY DATA],IEEE 1547-2018 / CEA
+T_isl_confirm,Hybrid passive persistence confirmation timer,80,ms,Islanding,4 cycles @ 50 Hz; rejects capacitor & chiller transients,[PROPOSED DESIGN],Section 7.4 Analysis
+S_DER_agg,Aggregate DS3 AC DER rating (Table 5 bracket),438.7,kVA,Grid_Sync,208.7 PV + 15.0 Wind + 200.0 BESS + 15.0 PHS VFD -> IEEE 1547 [0-500 kVA],[CALCULATED/SIMULATED RESULT],Module 3 & IEEE 1547 Tbl 5
+Sync_df_max,Max sync frequency diff (0-500 kVA),0.30,Hz,Grid_Sync,IEEE 1547-2018 Table 5 ceiling (internal target <= 0.05 Hz),[SECONDARY DATA],IEEE 1547-2018 Table 5
+Sync_dV_max,Max sync voltage diff (0-500 kVA),10.0,%,Grid_Sync,IEEE 1547-2018 Table 5 ceiling (internal target <= 2.0%),[SECONDARY DATA],IEEE 1547-2018 Table 5
+Sync_dth_max,Max sync phase angle diff (0-500 kVA),20.0,deg,Grid_Sync,IEEE 1547-2018 Table 5 ceiling (internal target <= 5.0 deg),[SECONDARY DATA],IEEE 1547-2018 Table 5
+T_enter_IEEE,Enter-service observation delay (IEEE 1547),300,s,Grid_Sync,IEEE 1547-2018 Clause 4.10.3 default (CEA India min = 60 s),[SECONDARY DATA],IEEE 1547-2018 Cl. 4.10.3
+T_ramp_IEEE,Enter-service active power soft-ramp time,300,s,Grid_Sync,IEEE 1547-2018 Clause 4.10.3 default linear ramp (1-1000 s),[SECONDARY DATA],IEEE 1547-2018 Cl. 4.10.3
