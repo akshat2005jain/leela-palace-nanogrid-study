@@ -1,0 +1,22 @@
+Test_ID,Category,Module_Function,Status,Runtime_s,Key_Metric_Name,Measured_Value,Target_or_Ref,Pass_Criteria
+T01,Solar_PV,pv_single_diode_villalva+pv_boost_inccond_mppt+pv_hourly_8760,PASS,10.560,MPPT_Eff_45C/Settle_ms/E_8760_kWh,100.000% / 48.0 ms / 348202.29 kWh,>99% / <100 ms / 348202.29 kWh,"Villalva NR<1e-9, Voc(5C)<750V, IncCond>99%, 8760h exact"
+T02,Solar_PV,pv_boost_inccond_mppt(T02),PASS,5.029,MinP@800V/Recovery_Eff,0.000 kW / 99.999%,<1.0 kW / >99.0%,Smooth rightward Vref->Voc derating & MPPT recovery
+T03,Wind_VAWT,wind_cp_heier_vawt+wind_pmsg_mppt_ode+wind_hourly_8760,PASS,22.908,FSM_Trans/GustClamp_kW/E_8760_kWh,2 / 15.000 kW / 8691.01 kWh,2 trans / <=15.0 kW / 8691.01 kWh,"Zero hysteresis chatter, isd=0 FOC, 15 kW clamp, 8760h exact"
+T04,BESS_LFP,bess_shepherd_thevenin+bess_buckboost_pi_ode+bess_aging_soh,PASS,19.141,Max|dVdc|%/Settle_ms/Fresh_vs_2L_EOL,1.98% / 14.40 ms / 13.70 vs 6.85 yr,<3.0% / <50 ms / Fresh>2nd-Life,"Vdc within 750+/-22.5V, settle<50ms, 15/20/90% SOC bounds"
+T05,Pool_PHS,phs_colebrook_hydraulics+phs_coupled_ode_fsm(T05)+phs_hourly_dispatch,PASS,5.877,Case1_Eout/RTE/VolErr/CSVErr,6.2157 kWh / 43.90% / 1.99e-11 m3 / 0.0109%,6.2157 kWh / 43.90% / <1e-9 m3 / <0.05%,Exact Colebrook-White CSV match & continuity conservation
+T06,Pool_PHS,phs_coupled_ode_fsm(T06),PASS,1.130,Lockout/WH_Atten%/dH_Abrupt_vs_Ramp,OK / 99.67% / 126.9->0.42 m,10:00 blocked / >99% surge atten,"06:00-21:59 lockout, 15m run/5m dwell, 15s VFD ramp"
+T07,EMS_12Mode,ems_hierarchical_12mode,PASS,0.121,Modes/LockoutViol/M04MaxGrid_kW,12/12 / 0 / 842.41 kW,12/12 / 0 / <=989.68 kW,"All 12 modes exercised, 0 lockout viol, M11 Bus A preserved"
+T08,VSC_LCL,vsc_lcl_dq_ode(T08),PASS,12.594,VacMaxDev%/|df|Max_Hz/VdcRange_V,"1.92% / 0.2168 Hz / [749.5,751.0]V","<5% / <0.30 Hz / [727.5,772.5]V",Bumpless GFL->GFM integrator preload transfer
+T09,DDSRF_PLL,ddsrf_pll(T09),PASS,3.605,VUI_est%/100Hz_Supp_dB/Settle_ms,15.00% / 193.2 dB / 31.7 ms,15.0% / >30 dB / <100 ms,DDSRF zero 100 Hz ripple under 15% neg-seq unbalance
+T10,Islanding,run_islanding_matrix(IS-01..IS-16),PASS,32.512,PassCount/FalseTrips/NDZ_Red%,16/16 / 0/6 / 72.73%,16/16 / 0/6 / >70%,"10/10 islands <2s w/ SFS, 0/6 nuisance trips, hybrid NDZ cut"
+T11,VSC_LCL,vsc_lcl_dq_ode(T11),PASS,15.921,Vac_ss_pu/f_ss_Hz/VdcRange_V,"0.9840 pu / 49.789 Hz / [731.0,751.2]V","[0.95,1.05] / [49.5,50.5] / +/-3%",GFM droop regulation on 90->185 kW Bus A step
+T12,VSC_LCL,vsc_lcl_dq_ode(T12),PASS,26.504,VdcMin_V/NoHWTrip/Settle_ms,701.99 V / 1 / 10.9 ms,>=700 V / 1 / <150 ms,100% PV loss + 50 kW load step within droop band
+T13,Grid_Sync,grid_resync_ieee1547(IEEE+CEA),PASS,2.199,df_Hz/dV%/dth_deg/dVstep%,0.0116 Hz / 0.00% / 2.63 deg / 1.78%,<=0.05 Hz / <=2% / <=5 deg / <5%,IEEE 300s + CEA 60s glitch reset + 0.5s hold + 300s ramp
+T14,Power_Quality,pq_fft_thd_ieee1547,PASS,0.697,TRD%/THDv%/fres_Hz/H10kHz_dB,1.126% / 0.816% / 1798.8 Hz / -26.06 dB,<5.0% / <3.0% / 500-5000 Hz / <-20 dB,IEEE 1547 Table 26 100% odd/even compliance & LCL Bode
+T15,Conservation,ems_hierarchical_12mode(audit_T15),PASS,0.000,"Max|DC,AC,Q_Res|_kW_kVAR",5.68e-14 kW/kVAR,<1.0e-06 kW/kVAR,"Exact DC-bus, AC-bus P/Q balance & Table 10.2 snapshot match"
+SYS01,System_8760h,sim_nanogrid_8760h(benchmark_10),PASS,14.012,MaxErr_NPC/LCOE/Imp/Peak/CO2,0.0000/0.0004/0.0000/0.0004/0.0001%,all <0.05%,10-arch exact match vs DS1_DS2_DS3_Comparison.csv
+SYS02,LCA_25yr,econ_lca_metrics(ISO14040+ReCiPe),PASS,0.002,MaxErr_12KPIs/DS3_Emb/DS3_CPBT,0.00561% / 392.22 t / 1.2637 yr,<0.05% / 392.22 t / 1.2637 yr,Exact 25-yr LCA & ReCiPe 2016 match vs CSV
+SYS03,ToU_Priority,sim_nanogrid_8760h(tou_priority_matrix),PASS,16.652,NPC_Range_INR_M/PHS_Max_kWh,"[1086.96, 1100.04]M / 956.0 kWh",9/9 valid finite runs,3 ToU regimes x 3 storage priorities (BESS/PHS/Split)
+SYS04,Sensitivity_MC,run_sensitivity_and_mc(92+MC2000x3),PASS,56.529,MaxErr92%/MC_ValErr%/Comb_P50_M,0.0004% / 0.0085% / 1087.56M,<0.05% / <0.50% / finite,92-run CSV match + PHS ablation + 2000x3 MC validated
+SYS05,Metaheuristics,run_metaheuristic_opt(PSO/GA/GWO+NSGA2+AHP),PASS,39.495,SitePSO8760_M/ExtPSO8760_M/ND_Pts/MaxCR,1077.263M / 844.458M / 6 pts / 0.0011,1077.263M / <850M / >=3 / <0.10,Exact-8760h PSO/GA/GWO + NSGA-II Pareto + AHP CR<0.10
+SYS06,Simulink_DryRun,verify_simulink_builder_dryrun,PASS,5.108,SS/Blocks/Signals/MFnc,8 SS / 184 blk / 286 sig / 21/21 mfc,8 SS / 0 topo err / 100% params,Simulink builder dry-run + live embedded m-func audit

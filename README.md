@@ -26,6 +26,7 @@ A complete, reproducible, independently verified techno-economic, control/island
 | [`05_lca_environmental/`](05_lca_environmental/) | ISO 14040/14044 25-year cradle-to-grave LCA model (`run_lca_model.py`), bottom-up Pool-PHS & VAWT BOMs, ReCiPe 2016 (H) framework & SimaPro 9.x protocol, and 4 figures. |
 | [`06_research_paper/`](06_research_paper/) | Complete 32-section manuscript ([`Research_Paper_Complete.md`](06_research_paper/Research_Paper_Complete.md)), 25-item [`Reproducibility_Package_and_Tables.md`](06_research_paper/Reproducibility_Package_and_Tables.md), 6-category [`Data_Classification_Audit.md`](06_research_paper/Data_Classification_Audit.md), [`verify_paper_integrity.py`](06_research_paper/verify_paper_integrity.py), and single-folder [`csv_deliverables/`](06_research_paper/csv_deliverables/) bundle (all 15 CSVs). |
 | [`07_verification/`](07_verification/) | Independent audit report ([`verification_report.md`](07_verification/verification_report.md), `7/7 PASS`, `0` errors) and reproducible verification scripts. |
+| [`08_matlab_nanogrid_suite/`](08_matlab_nanogrid_suite/) | Complete MATLAB R2022b+ / GNU Octave 10.3.0 integrated PV + Wind VAWT + LiFePO₄ BESS + Swimming-Pool PHS suite: dynamic ODE/control/islanding subsystems (`T01`–`T15`), 8,760h techno-economic/LCA/Monte Carlo/PSO-GA-GWO-NSGA-II-AHP studies, programmatic 8-subsystem Simulink `.slx` builder (`dry_run` live-verified), 6 CSV tables, `.mat` bundle, and 12 publication-quality PNG figures ([`08_matlab_nanogrid_suite/README.md`](08_matlab_nanogrid_suite/README.md)). |
 
 ---
 
@@ -33,7 +34,7 @@ A complete, reproducible, independently verified techno-economic, control/island
 
 All parameters and results strictly follow a 5-class provenance taxonomy (`[VERIFIED SITE DATA]`, `[SECONDARY DATA]`, `[ENGINEERING ASSUMPTION]`, `[CALCULATED/SIMULATED RESULT]`, `[PROPOSED DESIGN]`):
 - No proprietary hotel utility bills, smart-meter logs, structural slab capacities, or citations are fabricated.
-- Commercial GUI tools (**HOMER Pro GUI**, **MATLAB/Simulink GUI**, and **SimaPro 9.x / ecoinvent 3.10**) were **not executed locally**; all numerical results come from open, deterministic Python 3 standard-library scripts archived in this repository, accompanied by exact GUI replication inputs (`csv_deliverables/` and `init_nanogrid_params.m`).
+- Commercial GUI tools (**HOMER Pro GUI**, **MATLAB/Simulink GUI**, and **SimaPro 9.x / ecoinvent 3.10**) were **not executed locally**; all core manuscript numerical results come from open, deterministic Python 3 standard-library scripts archived in `02_`–`06_` (`37` SHA-256-locked deliverables), accompanied by exact GUI replication inputs (`csv_deliverables/` and `init_nanogrid_params.m`). Additionally, [`08_matlab_nanogrid_suite/`](08_matlab_nanogrid_suite/) provides a cross-verified MATLAB R2022b+ / GNU Octave 10.3.0 numerical and control implementation (`21/21 PASS` live-executed in GNU Octave 10.3.0) plus a programmatic Simulink `.slx` model builder ready for MATLAB R2022b+ with Simulink & Simscape Electrical.
 
 ---
 
@@ -46,3 +47,14 @@ python3 04_simulink_control_ems/verify_control_models.py
 python3 05_lca_environmental/run_lca_model.py
 python3 06_research_paper/verify_paper_integrity.py
 ```
+
+## Reproducing the MATLAB / GNU Octave Nanogrid Suite (`08_matlab_nanogrid_suite/`)
+
+```bash
+# Run all 15 subsystem/control tests (T01-T15) + 6 system/Simulink checks (21/21 PASS)
+octave-cli --no-gui --quiet --eval "addpath('08_matlab_nanogrid_suite'); startup_nanogrid(true); run_all_nanogrid_tests();"
+
+# Generate all 12 publication-quality PNG figures in 08_matlab_nanogrid_suite/results/figures/
+octave-cli --no-gui --quiet --eval "addpath('08_matlab_nanogrid_suite'); startup_nanogrid(true); generate_all_matlab_plots();"
+```
+See [`08_matlab_nanogrid_suite/README.md`](08_matlab_nanogrid_suite/README.md) for full MATLAB R2022b+ and programmatic Simulink `.slx` builder instructions.
