@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1120" width="1800" height="1120">
+  <title>High-Rise Commercial Building Single-Line Diagram (SLD) — Leela Palace New Delhi DS3 Nanogrid</title>
+  <defs>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0F2942"/></marker>
+  <marker id="arr-ht" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#7F1D1D"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#D97706"/></marker>
+  <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0284C7"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#7C3AED"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0D9488"/></marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#475569"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#DC2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#059669"/></marker>
+  <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1120" fill="#FFFFFF"/>
+  <rect x="14" y="14" width="1772" height="1092" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="14" y="14" width="1772" height="66" rx="6" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+  <rect x="14" y="66" width="1772" height="14" rx="0" fill="#0F2942" stroke="none" stroke-width="0"/>
+  <text x="36" y="44" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">HIGH-RISE COMMERCIAL BUILDING SINGLE-LINE DIAGRAM (SLD)</text>
+  <text x="36" y="66" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12" font-weight="400" fill="#CBD5E1" text-anchor="start">The Leela Palace, New Delhi (28.5801° N, 77.1894° E)  —  DS3 Hybrid AC/DC Nanogrid (Solar PV + Urban VAWT + LiFePO4 BESS + Rooftop Pool-PHS)</text>
+  <rect x="1338" y="25" width="428" height="44" rx="5" fill="#1E3A5F" stroke="#475569" stroke-width="1"/>
+  <text x="1552" y="43" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="middle">STD: IEEE 1547-2018  |  CEA INDIA  |  IEC 60617</text>
+  <text x="1552" y="60" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10" font-weight="400" fill="#93C5FD" text-anchor="middle">LOCKED SPEC: init_nanogrid_params.m  |  REV: DS3-V2</text>
+  <rect x="28" y="90" width="1082" height="106" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <rect x="40" y="82" width="232" height="18" rx="4" fill="#991B1B"/>
+  <text x="156.0" y="94.42" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">UTILITY 11 kV HT INCOMING FEEDER</text>
+  <rect x="38" y="104" width="224" height="82" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <circle cx="68" cy="145" r="19" fill="#FEF2F2" stroke="#991B1B" stroke-width="2.0"/>
+  <path d="M 56 145 Q 62 135 68 145 T 80 145" fill="none" stroke="#991B1B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="126" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12.5" font-weight="700" fill="#7F1D1D" text-anchor="start">NDMC 11 kV / 50 Hz</text>
+  <text x="96" y="143" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="600" fill="#1E293B" text-anchor="start">HT Incoming Feeder</text>
+  <text x="96" y="159" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">3-Ph 3-W | 1,200 kVA CD</text>
+  <text x="96" y="175" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">ToD: ₹9.09/11.36/13.63</text>
+  <line x1="262" y1="145" x2="292" y2="145" stroke="#991B1B" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-ht)"/>
+  <rect x="294" y="104" width="180" height="82" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <circle cx="316" cy="134" r="8" fill="none" stroke="#991B1B" stroke-width="1.8"/>
+  <circle cx="316" cy="154" r="8" fill="none" stroke="#991B1B" stroke-width="1.8"/>
+  <text x="316" y="137.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="8" font-weight="700" fill="#991B1B" text-anchor="middle">C</text>
+  <text x="316" y="157.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="8" font-weight="700" fill="#991B1B" text-anchor="middle">P</text>
+  <text x="333" y="125" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.8" font-weight="700" fill="#7F1D1D" text-anchor="start">HT Metering CT/PT</text>
+  <text x="333" y="142" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#334155" text-anchor="start">PT: 11 kV / 110 V</text>
+  <text x="333" y="157" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">CT: 100 / 5 A (Cl 0.2s)</text>
+  <text x="333" y="173" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="start">Bi-Dir ToD kVAh Meter</text>
+  <line x1="474" y1="145" x2="502" y2="145" stroke="#991B1B" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-ht)"/>
+  <rect x="504" y="104" width="190" height="82" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <rect x="516" y="135" width="20" height="20" rx="2" fill="#FEF2F2" stroke="#991B1B" stroke-width="2.0"/>
+  <line x1="520" y1="139" x2="532" y2="151" stroke="#991B1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="532" y1="139" x2="520" y2="151" stroke="#991B1B" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="546" y="126" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.8" font-weight="700" fill="#7F1D1D" text-anchor="start">HT VCB (52-HT)</text>
+  <text x="546" y="143" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">12 kV | 630 A | 25 kA</text>
+  <text x="546" y="159" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#475569" text-anchor="start">Relay: 50/51/50N/51N</text>
+  <text x="546" y="174" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.8" font-weight="400" fill="#475569" text-anchor="start">Spring-Charged VCB</text>
+  <line x1="694" y1="145" x2="720" y2="145" stroke="#991B1B" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-ht)"/>
+  <rect x="722" y="100" width="376" height="88" rx="7" fill="#FFFFFF" stroke="#0F2942" stroke-width="2.0" filter="url(#card-shadow)"/>
+  <circle cx="758" cy="140" r="18" fill="#FEF2F2" stroke="#991B1B" stroke-width="2.0"/>
+  <circle cx="782" cy="140" r="18" fill="#EFF6FF" stroke="#0F2942" stroke-width="2.0"/>
+  <text x="754" y="144" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="13" font-weight="700" fill="#991B1B" text-anchor="middle">Δ</text>
+  <text x="786" y="144" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="13" font-weight="700" fill="#0F2942" text-anchor="middle">Y</text>
+  <line x1="782" y1="158" x2="782" y2="164" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="782" y1="160" x2="782" y2="170" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="772" y1="170" x2="792" y2="170" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="775.5" y1="174.5" x2="788.5" y2="174.5" stroke="#0F2942" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="779" y1="179" x2="785" y2="179" stroke="#0F2942" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="814" y="121" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12" font-weight="700" fill="#0F2942" text-anchor="start">STEP-DOWN TRANSFORMERS T1 &amp; T2</text>
+  <text x="814" y="139" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">11 kV / 415 V  |  2 × 1,250 kVA (N+1)</text>
+  <text x="814" y="156" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.8" font-weight="600" fill="#1E40AF" text-anchor="start">Vector Group: Dyn11  |  %Z = 6.0%</text>
+  <text x="814" y="173" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">Dry-Type Cast Resin | Solidly Grounded Neutral</text>
+  <line x1="860" y1="188" x2="860" y2="218" stroke="#0F2942" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="872" y="207" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="600" fill="#0F2942" text-anchor="start">415 V LV Incomer (3-Ph, 4-W)</text>
+  <rect x="688" y="218" width="344" height="74" rx="7" fill="#EFF6FF" stroke="#0F2942" stroke-width="2.0" filter="url(#card-shadow)"/>
+  <rect x="704" y="244" width="22" height="22" rx="2" fill="#FFFFFF" stroke="#0F2942" stroke-width="2.0"/>
+  <line x1="709" y1="249" x2="721" y2="261" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="721" y1="249" x2="709" y2="261" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="715" y="239" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="8.5" font-weight="700" fill="#0F2942" text-anchor="middle">52-PCC</text>
+  <text x="740" y="240" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#0F2942" text-anchor="start">STS / MOTORIZED PCC BREAKER (CB-PCC)</text>
+  <text x="740" y="258" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#1E293B" text-anchor="start">Static Transfer Switch + 2,500 A 4P ACB</text>
+  <text x="740" y="275" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">Bidirectional PCC Intertie | Auto Resync Close</text>
+  <line x1="860" y1="292" x2="860" y2="318" stroke="#0F2942" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="1136" y="94" width="628" height="200" rx="8" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 1144 94 L 1756 94 Q 1764 94 1764 102 L 1764 122 L 1136 122 L 1136 102 Q 1136 94 1144 94 Z" fill="#5B21B6"/>
+  <text x="1450.0" y="112.14" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">IEEE 1547-2018 ANTI-ISLANDING, PROTECTION &amp; ACTIVE SYNCHRONIZER</text>
+  <rect x="1148" y="132" width="300" height="150" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="1160" y="151" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.5" font-weight="700" fill="#5B21B6" text-anchor="start">HYBRID ANTI-ISLANDING RELAY (81R/47/78)</text>
+  <text x="1160" y="170" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• ROCOF (81R): 2.20 / 0.60 Hz/s (60 ms win)</text>
+  <text x="1160" y="188" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Phase-Shift (78): |Δθ| ≥ 5.0° + Active SFS</text>
+  <text x="1160" y="206" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• ΔVUI (47): ≥ 1.00% step (1-s ref, 2.5% abs)</text>
+  <text x="1160" y="224" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• LVRT Fault Blocker: V1 &lt; 0.85 pu (0 False Trips)</text>
+  <text x="1160" y="242" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Persistence: 80 ms | Clear &lt; 2.0 s (IEEE 1547)</text>
+  <text x="1160" y="260" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Verified: 16/16 Scenarios | 72.7% NDZ Cut</text>
+  <rect x="1458" y="132" width="294" height="150" rx="6" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+  <text x="1470" y="151" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="start">ACTIVE SYNCHRONIZER (ANSI 25) &amp; SHED</text>
+  <text x="1470" y="170" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Internal Sync Target: Δf ≤ 0.05 Hz</text>
+  <text x="1470" y="188" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Voltage / Phase: ΔV ≤ 2.0% | Δθ ≤ 5.0°</text>
+  <text x="1470" y="206" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• IEEE 1547 Table 5 Max: 0.3 Hz / 10% / 20°</text>
+  <text x="1470" y="224" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Enter-Service: 300 s (IEEE) / 60 s (CEA)</text>
+  <text x="1470" y="242" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Post-Sync Active Ramp: 300 s Soft Load</text>
+  <text x="1470" y="260" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#1E293B" text-anchor="start">• Mode M11: Trips CB-SHED in ≤ 60 ms</text>
+  <line x1="1032" y1="240" x2="1134" y2="240" stroke="#0D9488" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="5,3" marker-end="url(#arr-teal)"/>
+  <text x="1083" y="232" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#0F766E" text-anchor="middle">V_pcc, f, VUI</text>
+  <line x1="1134" y1="268" x2="1034" y2="268" stroke="#7C3AED" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6,3" marker-end="url(#arr-purple)"/>
+  <text x="1083" y="283" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#6D28D9" text-anchor="middle">Trip / Sync</text>
+  <path d="M 1720 294 L 1720 364 L 1630 364" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arr-purple)"/>
+  <text x="1716" y="309" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#6D28D9" text-anchor="end">M11 Shed Trip</text>
+  <rect x="36" y="318" width="1728" height="24" rx="4" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+  <text x="900" y="334.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">MAIN 415 V / 50 Hz 3-PHASE 4-WIRE PCC &amp; NANOGRID AC BUS   |   Agg. DER = 438.7 kVA (IEEE 1547 0–500 kVA Bracket)   |   Site Peak = 1,119.83 kW</text>
+  <rect x="36" y="384" width="540" height="288" rx="8" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <rect x="48" y="375" width="290" height="18" rx="4" fill="#0369A1"/>
+  <text x="193.0" y="387.42" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">POOL-PHS AC &amp; HYDRAULIC BRANCH (415 V)</text>
+  <line x1="306" y1="342" x2="306" y2="400" stroke="#0F2942" stroke-width="3.0" stroke-linecap="round"/>
+  <rect x="296" y="352" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#0F2942" stroke-width="2.0"/>
+  <line x1="300" y1="356" x2="312" y2="368" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="312" y1="356" x2="300" y2="368" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="322" y="366" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#0F2942" text-anchor="start">CB-PHS (63 A 3P)</text>
+  <rect x="50" y="400" width="512" height="60" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="62" y="412" width="42" height="36" rx="4" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+  <line x1="62" y1="448" x2="104" y2="412" stroke="#0369A1" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="72" y="427" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="middle">~</text>
+  <text x="94" y="443" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="middle">~</text>
+  <text x="116" y="420" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.0" font-weight="700" fill="#0C4A6E" text-anchor="start">15 kVA (15 kW) 4-QUADRANT REGENERATIVE AFE VFD</text>
+  <text x="116" y="437" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="400" fill="#334155" text-anchor="start">η_vfd = 96.0% | 15 s Soft Ramp (99.67% Surge Cut: 126.9→0.42 m)</text>
+  <text x="116" y="452" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.5" font-weight="400" fill="#475569" text-anchor="start">Coupled on 415 V Bus | 06:00–21:59 IST Lockout | Min-Run 15 m / Dwell 5 m</text>
+  <line x1="306" y1="460" x2="306" y2="478" stroke="#0F2942" stroke-width="2.6" stroke-linecap="round" marker-start="url(#arr-navy)" marker-end="url(#arr-navy)"/>
+  <rect x="50" y="478" width="512" height="62" rx="7" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="58" y="486" width="242" height="46" rx="5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="179" y="504" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#1E3A8A" text-anchor="middle">Centrifugal Pump: 11.33 kW</text>
+  <text x="179" y="522" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">η_p=80%, η_m=92% | Q = 20.0 L/s</text>
+  <rect x="312" y="486" width="242" height="46" rx="5" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.2"/>
+  <text x="433" y="504" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#0E7490" text-anchor="middle">Reversible PAT Gen: 4.97 kW</text>
+  <text x="433" y="522" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">η_t=74%, η_g=91% | 43.90% RTE</text>
+  <path d="M 179 540 L 179 572" fill="none" stroke="#0284C7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-cyan)" marker-end="url(#arr-cyan)"/>
+  <path d="M 433 540 L 433 572" fill="none" stroke="#0284C7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-cyan)" marker-end="url(#arr-cyan)"/>
+  <line x1="179" y1="556" x2="433" y2="556" stroke="#0284C7" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="186" y="546" width="240" height="20" rx="4" fill="#0284C7"/>
+  <text x="306.0" y="559.384" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">DN150 SS 316L | H=40 m | h_loss=0.7955 m</text>
+  <rect x="50" y="574" width="270" height="88" rx="7" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="50" y="574" width="270" height="22" rx="5" fill="#0284C7" stroke="none" stroke-width="1.5"/>
+  <rect x="50" y="588" width="270" height="8" rx="0" fill="#0284C7" stroke="none" stroke-width="1.5"/>
+  <text x="185" y="589.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROOFTOP SWIMMING POOL (UPPER)</text>
+  <text x="60" y="612" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">11th Fl: 25 × 9 × 1.2 m (270 m³ static)</text>
+  <text x="60" y="628" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">Usable: 90 m³ (Δh = 0.40 m, A = 225 m²)</text>
+  <text x="60" y="644" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">Case 1: 6.22 kWh/cyc (Case 3: 40.96 kWh)</text>
+  <rect x="334" y="574" width="228" height="88" rx="7" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="334" y="574" width="228" height="22" rx="5" fill="#0369A1" stroke="none" stroke-width="1.5"/>
+  <rect x="334" y="588" width="228" height="8" rx="0" fill="#0369A1" stroke="none" stroke-width="1.5"/>
+  <text x="448" y="589.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="700" fill="#FFFFFF" text-anchor="middle">B3 BASEMENT SUMP (LOWER)</text>
+  <text x="344" y="612" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">Enclosed Tank: 120 m³ (60 m²)</text>
+  <text x="344" y="628" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">Closed-Loop Water Conservation</text>
+  <text x="344" y="644" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.9" font-weight="400" fill="#0F172A" text-anchor="start">L_pipe = 55 m | f_D = 0.01687</text>
+  <line x1="860" y1="342" x2="860" y2="396" stroke="#0F2942" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="850" y="354" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#0F2942" stroke-width="2.0"/>
+  <line x1="854" y1="358" x2="866" y2="370" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="866" y1="358" x2="854" y2="370" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="876" y="368" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#0F2942" text-anchor="start">CB-VSC (800 A ACB)</text>
+  <rect x="606" y="396" width="504" height="114" rx="8" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2.0" filter="url(#card-shadow)"/>
+  <rect x="616" y="406" width="122" height="94" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="654" y1="412" x2="654" y2="420" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M 654 420 Q 664 424 654 428 Q 664 432 654 436 Q 664 440 654 444" fill="none" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="635" y="436" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#1E40AF" text-anchor="middle">L2</text>
+  <line x1="654" y1="444" x2="654" y2="462" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="654" cy="453" r="3" fill="#0F2942" stroke="none" stroke-width="2"/>
+  <path d="M 654 462 Q 664 466 654 470 Q 664 474 654 478 Q 664 482 654 486" fill="none" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="635" y="478" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#1E40AF" text-anchor="middle">L1</text>
+  <line x1="654" y1="486" x2="654" y2="495" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="654" y1="453" x2="682" y2="453" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="682" y1="445" x2="682" y2="461" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="688" y1="445" x2="688" y2="461" stroke="#0F2942" stroke-width="2.0" stroke-linecap="round"/>
+  <text x="685" y="440" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="8.5" font-weight="700" fill="#1E40AF" text-anchor="middle">Cf</text>
+  <line x1="688" y1="453" x2="698" y2="453" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="698" y="447" width="18" height="12" rx="1" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="707" y="441" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="middle">Rd</text>
+  <line x1="716" y1="453" x2="725" y2="453" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="725" y1="453" x2="725" y2="463" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="715" y1="463" x2="735" y2="463" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="718.5" y1="467.5" x2="731.5" y2="467.5" stroke="#0F2942" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="722" y1="472" x2="728" y2="472" stroke="#0F2942" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="750" y="418" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12" font-weight="700" fill="#1E3A8A" text-anchor="start">DAMPED LCL HARMONIC FILTER</text>
+  <text x="750" y="437.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">L1 = 99.7 µH (Inv)   |  L2 = 39.9 µH (Grid)</text>
+  <text x="750" y="454.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">Cf = 274.9 µF (Y)    |  Rd = 0.107 Ω (Passive)</text>
+  <text x="750" y="472.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">f_res = 1,798.8 Hz   |  |H(10 kHz)| = -26.06 dB</text>
+  <text x="750" y="489.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">IEEE 1547 PQ: TRD = 1.13% (&lt;5%) | THD_v = 0.82%</text>
+  <line x1="860" y1="510" x2="860" y2="532" stroke="#0F2942" stroke-width="3.5" stroke-linecap="round" marker-start="url(#arr-navy)" marker-end="url(#arr-navy)"/>
+  <rect x="606" y="532" width="504" height="118" rx="8" fill="#FFFFFF" stroke="#0F2942" stroke-width="2.2" filter="url(#card-shadow)"/>
+  <rect x="622" y="550" width="86" height="82" rx="5" fill="#FFFBEB" stroke="#0F2942" stroke-width="2.0"/>
+  <line x1="622" y1="632" x2="708" y2="550" stroke="#0F2942" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="645" y="578" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="22" font-weight="700" fill="#0F2942" text-anchor="middle">~</text>
+  <text x="645" y="594" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#1E40AF" text-anchor="middle">3-Ph</text>
+  <text x="685" y="613" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="22" font-weight="700" fill="#B45309" text-anchor="middle">=</text>
+  <text x="685" y="626" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#B45309" text-anchor="middle">750V</text>
+  <text x="726" y="554" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12" font-weight="700" fill="#0F2942" text-anchor="start">425 kVA BIDIRECTIONAL INTERLINKING VSC</text>
+  <text x="726" y="573.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">Bridge: 415 V AC (50 Hz) ↔ 750 V Common DC Bus</text>
+  <text x="726" y="590.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">Modulation: 10 kHz SVPWM / SPWM  |  η_nom = 97.0%</text>
+  <text x="726" y="608.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">Modes: GFL (PQ / V_dc) ↔ Bumpless GFM (V/f Droop)</text>
+  <text x="726" y="625.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="400" fill="#1E293B" text-anchor="start">PLL: DDSRF-PLL (193.2 dB 100 Hz Ripple Rejection)</text>
+  <line x1="860" y1="650" x2="860" y2="684" stroke="#D97706" stroke-width="4.0" stroke-linecap="round" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+  <line x1="1286" y1="342" x2="1286" y2="396" stroke="#0F2942" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <rect x="1276" y="354" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#065F46" stroke-width="2.0"/>
+  <line x1="1280" y1="358" x2="1292" y2="370" stroke="#065F46" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="1292" y1="358" x2="1280" y2="370" stroke="#065F46" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="1302" y="368" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#065F46" text-anchor="start">CB-CRIT (400 A)</text>
+  <line x1="1610" y1="342" x2="1610" y2="396" stroke="#0F2942" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <rect x="1600" y="354" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#991B1B" stroke-width="2.0"/>
+  <line x1="1604" y1="358" x2="1616" y2="370" stroke="#991B1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="1616" y1="358" x2="1604" y2="370" stroke="#991B1B" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="1591" cy="364" r="7.5" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.3"/>
+  <text x="1591" y="367.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.5" font-weight="700" fill="#DC2626" text-anchor="middle">M</text>
+  <text x="1578" y="368" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#991B1B" text-anchor="end">CB-SHED (1,600 A)</text>
+  <rect x="1140" y="396" width="296" height="198" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 1148 396 L 1428 396 Q 1436 396 1436 404 L 1436 424 L 1140 424 L 1140 404 Q 1140 396 1148 396 Z" fill="#065F46"/>
+  <text x="1288.0" y="413.96" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">BUS A: CRITICAL LOADS (185 kW)</text>
+  <text x="1152" y="444" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">Priority 1 — Protected Tier-1 Bus</text>
+  <text x="1152" y="464" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">Share: 26.2% of 706 kW Avg Load</text>
+  <text x="1152" y="484" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">• Life-Safety &amp; Emergency Lighting</text>
+  <text x="1152" y="504" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">• BMS, IT / PMS Servers &amp; Security</text>
+  <text x="1152" y="524" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">• Chiller Controls &amp; Fire Pumps</text>
+  <text x="1152" y="544" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">• Cold Storage &amp; 2 Essential Lifts</text>
+  <text x="1152" y="564" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#064E3B" text-anchor="start">M11 Island: Fed 100% | 1.54 h DS3</text>
+  <rect x="1456" y="396" width="308" height="198" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 1464 396 L 1756 396 Q 1764 396 1764 404 L 1764 424 L 1456 424 L 1456 404 Q 1456 396 1464 396 Z" fill="#991B1B"/>
+  <text x="1610.0" y="413.96" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">BUS B: NON-CRITICAL (935 kW PEAK)</text>
+  <text x="1468" y="444" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">Priority 2 — Sheddable Bulk Bus</text>
+  <text x="1468" y="464" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">Peak: 935 kW | Mean: 521 kW (73.8%)</text>
+  <text x="1468" y="484" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">• Central Centrifugal HVAC Chillers</text>
+  <text x="1468" y="504" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">• Cooling Towers &amp; Banquet AHUs</text>
+  <text x="1468" y="524" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">• Commercial Laundry &amp; ESPA Spa</text>
+  <text x="1468" y="544" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">• Non-Essential Lifts &amp; Facade Lights</text>
+  <text x="1468" y="564" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="400" fill="#7F1D1D" text-anchor="start">M11 Island: Auto-Shed ≤ 60 ms</text>
+  <rect x="1140" y="608" width="296" height="58" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.7" filter="url(#card-shadow)"/>
+  <line x1="1162" y1="622" x2="1162" y2="634" stroke="#B45309" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="1152" y1="634" x2="1172" y2="634" stroke="#B45309" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="1152" y1="640" x2="1172" y2="640" stroke="#B45309" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="1162" y1="640" x2="1162" y2="652" stroke="#B45309" stroke-width="2.0" stroke-linecap="round"/>
+  <text x="1184" y="629" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.8" font-weight="700" fill="#92400E" text-anchor="start">DC-LINK CAPACITOR: C_dc = 16 mF</text>
+  <text x="1184" y="647" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">±3% Reg: 727.5–772.5 V | Droop 700–800 V</text>
+  <line x1="1286" y1="666" x2="1286" y2="684" stroke="#D97706" stroke-width="3.0" stroke-linecap="round"/>
+  <rect x="1456" y="608" width="308" height="58" rx="6" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.7" filter="url(#card-shadow)"/>
+  <rect x="1468" y="622" width="24" height="30" rx="3" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="1480" y="641" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="12" font-weight="700" fill="#C2410C" text-anchor="middle">R</text>
+  <text x="1502" y="629" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.8" font-weight="700" fill="#9A3412" text-anchor="start">BRAKING CHOPPER: 815 V ACTIVE</text>
+  <text x="1502" y="647" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">HW Trip: 660 V UV / 830 V OV | SPD + GFDI</text>
+  <line x1="1610" y1="666" x2="1610" y2="684" stroke="#D97706" stroke-width="3.0" stroke-linecap="round"/>
+  <rect x="36" y="684" width="1728" height="24" rx="4" fill="#B45309" stroke="#92400E" stroke-width="1"/>
+  <text x="900" y="700.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">750 V COMMON DC BUS   |   C_dc = 16 mF   |   Normal Regulation: 727.5–772.5 V (±3%)   |   Braking Chopper: 815 V   |   HW Trip: 660 / 830 V</text>
+  <line x1="310" y1="708" x2="310" y2="754" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" marker-start="url(#arr-amber)"/>
+  <rect x="300" y="719" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#B45309" stroke-width="2.0"/>
+  <line x1="304" y1="723" x2="316" y2="735" stroke="#B45309" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="316" y1="723" x2="304" y2="735" stroke="#B45309" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="326" y="733" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="start">DC-CB + aR/gPV Fuse (800 A)</text>
+  <rect x="46" y="754" width="528" height="96" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="60" y="774" width="54" height="54" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <line x1="60" y1="828" x2="114" y2="774" stroke="#B45309" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="74" y="796" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">=</text>
+  <text x="100" y="820" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">=</text>
+  <text x="128" y="775" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="start">208.7 kW DC-DC BOOST CONVERTER (PV)</text>
+  <text x="128" y="793.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">DC/AC = 1.15 | f_sw = 10 kHz | η_boost = 98.3%</text>
+  <text x="128" y="809.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">L_pv = 0.380 mH | C_in = 315.5 µF | CCM Step-Up</text>
+  <text x="128" y="826.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Control: Variable-Step IncCond MPPT (2 ms) + M11 OVC</text>
+  <line x1="310" y1="850" x2="310" y2="872" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" marker-start="url(#arr-amber)"/>
+  <rect x="46" y="872" width="528" height="144" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 54 872 L 566 872 Q 574 872 574 880 L 574 900 L 46 900 L 46 880 Q 46 872 54 872 Z" fill="#B45309"/>
+  <text x="310.0" y="890.14" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">SOLAR PV ARRAY — 240.13 kWp (ROOFTOP)</text>
+  <rect x="62" y="916" width="56" height="48" rx="3" fill="#1E3A8A" stroke="#0F2942" stroke-width="1.6"/>
+  <line x1="80" y1="916" x2="80" y2="964" stroke="#93C5FD" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="98" y1="916" x2="98" y2="964" stroke="#93C5FD" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="62" y1="932" x2="118" y2="932" stroke="#93C5FD" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="62" y1="948" x2="118" y2="948" stroke="#93C5FD" stroke-width="1.0" stroke-linecap="round"/>
+  <text x="90" y="982" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#92400E" text-anchor="middle">9S × 46P</text>
+  <text x="134" y="921.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">414 × 580 Wp Jinko TOPCon (JKM580N-72HL4)</text>
+  <text x="134" y="938.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Array STC: V_mp = 390.15 V | I_mp = 615.48 A</text>
+  <text x="134" y="956.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Cold V_oc = 494.3 V (&lt; 750 V) | NOCT = 45°C</text>
+  <text x="134" y="973.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Roof Footprint: 1,572 m² Gross (GCR = 0.68)</text>
+  <text x="134" y="991.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Annual Yield: 348,202 kWh/yr (5.64% Hotel RF)</text>
+  <line x1="900" y1="708" x2="900" y2="754" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" marker-start="url(#arr-amber)"/>
+  <rect x="890" y="719" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.0"/>
+  <line x1="894" y1="723" x2="906" y2="735" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="906" y1="723" x2="894" y2="735" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="916" y="733" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="start">DC-CB (40 A) + Gust Dump</text>
+  <rect x="626" y="754" width="548" height="96" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="640" y="774" width="54" height="54" rx="5" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.6"/>
+  <line x1="640" y1="828" x2="694" y2="774" stroke="#0F766E" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="654" y="796" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#0F766E" text-anchor="middle">~</text>
+  <text x="680" y="820" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">=</text>
+  <text x="708" y="775" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="start">ACTIVE RECTIFIER + BOOST MPPT (WIND)</text>
+  <text x="708" y="793.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Optimum-Torque MPPT: K_opt = 1.1979 | η_conv = 94.0%</text>
+  <text x="708" y="809.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Cut-In Hysteresis FSM: 2.70 / 2.30 m/s (0 Chatter)</text>
+  <text x="708" y="826.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Overspeed Braking / Dump Clamp: 15.0 kW Max</text>
+  <line x1="900" y1="850" x2="900" y2="872" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round" marker-start="url(#arr-teal)"/>
+  <rect x="626" y="872" width="548" height="144" rx="8" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 634 872 L 1166 872 Q 1174 872 1174 880 L 1174 900 L 626 900 L 626 880 Q 626 872 634 872 Z" fill="#0F766E"/>
+  <text x="900.0" y="890.14" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">URBAN WIND VAWT + d-q PMSG — 15.0 kW</text>
+  <circle cx="668" cy="940" r="23" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.0"/>
+  <text x="668" y="945" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#0F766E" text-anchor="middle">G</text>
+  <text x="668" y="956" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="7.8" font-weight="700" fill="#0F766E" text-anchor="middle">PMSG</text>
+  <text x="668" y="982" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">3 × 5 kW</text>
+  <text x="708" y="921.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">3 × 5.0 kW Aeolos-V H-Darrieus VAWT (42 m Hub)</text>
+  <text x="708" y="938.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Direct-Drive d-q PMSG: 8 Pole Pairs, ψ_f = 0.38 Wb</text>
+  <text x="708" y="956.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Swept Area: 23.4 m²/unit | 0.75× Urban Derating</text>
+  <text x="708" y="973.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Cut-In 2.5 | Rated 11.0 | Cut-Out 25.0 m/s</text>
+  <text x="708" y="991.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Delhi 3.69 m/s @ 42 m -&gt; CF 6.61% | 8,691 kWh/yr</text>
+  <line x1="1490" y1="708" x2="1490" y2="754" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+  <rect x="1480" y="719" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.0"/>
+  <line x1="1484" y1="723" x2="1496" y2="735" stroke="#1D4ED8" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="1496" y1="723" x2="1484" y2="735" stroke="#1D4ED8" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="1506" y="733" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="start">DC-CB + Pyro-Fuse + Pre-Chg</text>
+  <rect x="1226" y="754" width="528" height="96" rx="7" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="1240" y="774" width="54" height="54" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <line x1="1240" y1="828" x2="1294" y2="774" stroke="#1D4ED8" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="1254" y="796" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" text-anchor="middle">=</text>
+  <text x="1280" y="820" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">=</text>
+  <text x="1308" y="775" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="start">200 kW BIDIRECTIONAL BUCK-BOOST PCS</text>
+  <text x="1308" y="793.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">f_sw = 10 kHz | L_b = 0.347 mH | η_pcs = 97.0%</text>
+  <text x="1308" y="809.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Dual-Loop PI: Outer V_dc (750 V ±3%) + Inner I_bat</text>
+  <text x="1308" y="826.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.1" font-weight="400" fill="#1E293B" text-anchor="start">Test T04 Step: max |ΔV_dc| = 1.98% (14.4 ms Settle)</text>
+  <line x1="1490" y1="850" x2="1490" y2="872" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+  <rect x="1226" y="872" width="528" height="144" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <path d="M 1234 872 L 1746 872 Q 1754 872 1754 880 L 1754 900 L 1226 900 L 1226 880 Q 1226 872 1234 872 Z" fill="#1D4ED8"/>
+  <text x="1490.0" y="890.14" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">LiFePO4 BESS — 400 kWh / 200 kW (512 V)</text>
+  <line x1="1248" y1="920" x2="1292" y2="920" stroke="#1E3A8A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1258" y1="926" x2="1282" y2="926" stroke="#1E3A8A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="1248" y1="934" x2="1292" y2="934" stroke="#1E3A8A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1258" y1="940" x2="1282" y2="940" stroke="#1E3A8A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="1248" y1="948" x2="1292" y2="948" stroke="#1E3A8A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1258" y1="954" x2="1282" y2="954" stroke="#1E3A8A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="1248" y1="962" x2="1292" y2="962" stroke="#1E3A8A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1258" y1="968" x2="1282" y2="968" stroke="#1E3A8A" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="1270" y="986" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">160S LFP</text>
+  <text x="1308" y="921.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">512 V Nominal Rack (160S LiFePO4, 781.25 Ah, 0.5C)</text>
+  <text x="1308" y="938.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">SOC Window: 15–90% (20% Grid Arb / 15% Island)</text>
+  <text x="1308" y="956.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Round-Trip Eff: 92.0% DC / 86.56% AC | R_int 21 mΩ</text>
+  <text x="1308" y="973.5" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">PHS Triggers: Pump ≥ 82% SOC | Gen ≤ 35% SOC</text>
+  <text x="1308" y="991.0" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#1E293B" text-anchor="start">Rainflow Life: 13.70 yr Fresh (6.85 yr 2nd-Life)</text>
+  <rect x="36" y="1030" width="1728" height="60" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="54" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#0F2942" text-anchor="start">LEGEND:</text>
+  <line x1="124" y1="1050" x2="154" y2="1050" stroke="#991B1B" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="162" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">11 kV HT AC Feeder</text>
+  <line x1="296" y1="1050" x2="326" y2="1050" stroke="#0F2942" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="334" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">415 V / 50 Hz LV AC Bus</text>
+  <line x1="492" y1="1050" x2="522" y2="1050" stroke="#D97706" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="530" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">750 V Common DC Bus</text>
+  <line x1="680" y1="1050" x2="710" y2="1050" stroke="#0284C7" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="718" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">DN150 Hydraulic Penstock</text>
+  <line x1="884" y1="1050" x2="914" y2="1050" stroke="#7C3AED" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6,3"/>
+  <text x="922" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">Protection / Trip Command</text>
+  <line x1="1088" y1="1050" x2="1118" y2="1050" stroke="#0D9488" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="5,3"/>
+  <text x="1126" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.3" font-weight="600" fill="#1E293B" text-anchor="start">CT/PT Telemetry &amp; Sync</text>
+  <text x="54" y="1077" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#475569" text-anchor="start">LOCKED SITE ANCHOR:  Annual Load = 6,184,561.34 kWh/yr  |  Mean = 706.00 kW  |  Peak = 1,119.83 kW  |  DS3 Peak Cap = 989.68 kW (1,075 kVA CD)  |  DS3 Export Cap = 208.70 kW (&lt;500 kW DERC)</text>
+</svg>

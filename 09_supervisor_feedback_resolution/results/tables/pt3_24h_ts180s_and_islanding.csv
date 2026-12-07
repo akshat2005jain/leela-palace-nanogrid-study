@@ -1,0 +1,33 @@
+Section,Case_ID,Metric,Value,Units,Limit_or_Target,Status,Notes
+RealClock_24h_Config,Sim_Clock,StopTime_s,86400.0000,s,86400 s (24 h),PASS,"True 24h wall-clock (00:00-24:00 IST), DOY 173 (Month 06 Day 22)"
+RealClock_24h_Config,Sim_Clock,FixedStep_Ts_s,180.0000,s,180 s (3 min),PASS,N = 480 real-clock discrete steps
+RealClock_24h_Config,Peak_Day_Input,Peak_Hotel_Load_kW,1119.8300,kW,1119.83 kW,PASS,Interpolated from Hourly_8760_Load_Profile.csv (zero hardcoded arrays)
+RealClock_24h_Config,Subsystem_Check,Villalva_Midday_MPP_kW,191.8059,kW,>0 kW,PASS,"Villalva 5-param cross-check at POA=899.1 W/m2, Tcell=60.6 C"
+RealClock_24h_Config,Subsystem_Check,VAWT_Urban_Cp_max,0.2550,-,0.2550,PASS,Aeolos-V urban-derated Cp (Heier ref=0.4800)
+RealClock_24h_Config,Subsystem_Check,PHS_Colebrook_RTE_pct,43.8952,%,43.90%,PASS,"f_D=0.01687, h_loss=0.7955 m, E_out=6.2157 kWh/cycle"
+24h_DS3_Locked,DS3_240kWp,Daily_Load_Served_kWh,19518.4489,kWh/day,>0,PASS,June 22 peak-summer hotel demand
+24h_DS3_Locked,DS3_240kWp,Daily_RE_AC_Gen_kWh,1288.6601,kWh/day,>0,PASS,PV=1279.6 kWh_DC + Wind=48.9 kWh_DC
+24h_DS3_Locked,DS3_240kWp,Daily_Grid_Import_kWh,18215.1715,kWh/day,<E_load,PASS,NDMC 11 kV HT feeder
+24h_DS3_Locked,DS3_240kWp,Daily_Renewable_Fraction_pct,6.6772,%,Rooftop-capped,PASS,Physical 240 kWp rooftop limit
+24h_DS3_Locked,DS3_240kWp,Peak_Grid_Import_kW,1089.4469,kW,<=1119.83 kW,PASS,Peaks during evening HVAC ramp
+24h_DS3_Locked,DS3_240kWp,Max_Power_Conservation_Err_kW,1.137e-13,kW,<1e-9 kW,PASS,Exact DC and AC bus balance across all 480 steps
+24h_DS3_Locked,DS3_240kWp,BESS_SOC_Min_pct,20.0000,%,>=20.0% grid,PASS,Shepherd + Coulomb counting
+24h_DS3_Locked,DS3_240kWp,BESS_SOC_Max_pct,85.0000,%,<=90.0%,PASS,"Shepherd V_bat range [508.2, 541.6] V"
+24h_DS3_Locked,DS3_240kWp,PHS_Pool_Level_Min_m,0.0000,m,>=0.00 m,PASS,Active overnight PAT drawdown
+24h_DS3_Locked,DS3_240kWp,PHS_Pool_Level_Max_m,0.2400,m,<=0.40 m,PASS,Active swing dh_u=0.240 m (SOC 0.0%..60.0%)
+24h_DS3_Locked,DS3_240kWp,PHS_Energy_Pumped_kWh,6.7968,kWh/day,>0,PASS,Off-peak 05:00-06:00 night pumping
+24h_DS3_Locked,DS3_240kWp,PHS_Energy_Generated_kWh,6.7136,kWh/day,>0,PASS,Summer ToD peak 00-01h & 22-24h PAT gen
+24h_DS3_Locked,DS3_240kWp,PHS_Amenity_Lockout_Violations,0.0000,count,0,PASS,Zero pumping/PAT during 06:00-21:59 IST
+24h_DS3_Locked,DS3_240kWp,PHS_Pool_Sump_Vol_Err_m3,1.421e-14,m^3,<1e-9 m^3,PASS,Coupled A_pool*dh_u + A_sump*dh_l = 0
+24h_TrackB_HighRF,TrackB_2900kWp,Daily_Renewable_Fraction_pct,56.5992,%,>50.0%,PASS,2900 kWp PV + 150 kW Wind + 2000 kWh BESS
+24h_TrackB_HighRF,TrackB_2900kWp,Midday_RE_Surplus_kWh,5462.0754,kWh/day,>0,PASS,Active midday surplus charges BESS to 90% + exports
+24h_TrackB_HighRF,TrackB_2900kWp,Daily_Grid_Export_kWh,4551.9099,kWh/day,>=0,PASS,Net metering / open-access export
+24h_TrackB_HighRF,TrackB_2900kWp,Peak_Grid_Import_kW,850.0000,kW,<=989.68 kW,PASS,Evening peak shaved via 600 kW BESS
+24h_TrackB_HighRF,TrackB_2900kWp,BESS_SOC_Range_pct,70.0000,%,>40%,PASS,SOC [20.0%..90.0%]
+24h_TrackB_HighRF,TrackB_2900kWp,Max_Power_Conservation_Err_kW,1.137e-13,kW,<1e-9 kW,PASS,Exact DC and AC bus balance across all 480 steps
+Nyquist_Proof,Slow_vs_Fast,Slow_Step_to_10ms_Ratio,18000.0000,x,18000x (Impossible),PASS,"Ts=180 s (fs=5.5556 mHz, f_nyq=2.7778 mHz) cannot resolve 10 ms (100 Hz) relay"
+Nyquist_Proof,Slow_vs_Fast,Fast_Transient_fs_Hz,10000.0000,Hz,10000 Hz (Ts=100 us),PASS,"200 samples/cycle @ 50 Hz; resolves ROCOF, Phase-Jump, dVUI, and SFS cleanly"
+MultiRate_Islanding_10kHz,SC1,Clearing_Time_ms,146.7000,ms,TRIP & Clear < 2000 ms,PASS,dP=+20% Fast ROCOF | Dec=TRIP (PassiveOnly=TRIP) | Det=116.7 ms | Clear=146.7 ms | ROCOF=-3.05 Hz/s | |dtheta|=38.24 deg | dVUI=1.47% | V1min=0.94 pu | Mech=Tier_2_Hybrid_ROCOF_VUI
+MultiRate_Islanding_10kHz,SC2,Clearing_Time_ms,175.5000,ms,TRIP & Clear < 2000 ms,PASS,dP=+6% + PhaseJump + dVUI | Dec=TRIP (PassiveOnly=TRIP) | Det=145.5 ms | Clear=175.5 ms | ROCOF=-9.21 Hz/s | |dtheta|=11.48 deg | dVUI=1.74% | V1min=0.97 pu | Mech=Tier_2_Hybrid_ROCOF_VUI
+MultiRate_Islanding_10kHz,SC3,Clearing_Time_ms,341.9000,ms,TRIP & Clear < 2000 ms,PASS,0% Balanced RLC Qf=2.5 (SFS) | Dec=TRIP (PassiveOnly=NO_TRIP) | Det=311.9 ms | Clear=341.9 ms | ROCOF=+16.16 Hz/s | |dtheta|=86.44 deg | dVUI=0.00% | V1min=1.00 pu | Mech=Active_SFS_PhaseShift_Backup
+MultiRate_Islanding_10kHz,SC4,Clearing_Time_ms,0.0000,ms,NO_TRIP (LVRT Block),PASS,Ext Fault V1=0.68pu (LVRT) | Dec=NO_TRIP (PassiveOnly=NO_TRIP) | Det=NaN ms | Clear=NaN ms | ROCOF=-8.30 Hz/s | |dtheta|=2.64 deg | dVUI=19.46% | V1min=0.68 pu | Mech=LVRT_0.85pu_Blocked

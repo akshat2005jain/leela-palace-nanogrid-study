@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-07T00:00:00.000Z" agent="LeelaPalace-Nanogrid-Engineering-Suite" version="24.7.17" type="device">
+  <diagram id="leela_wf_03" name="03_Project_Workflow_Pipeline">
+    <mxGraphModel dx="1800" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b&gt;END-TO-END PROJECT WORKFLOW PIPELINE (6-STAGE CLOSED-LOOP METHODOLOGY)&lt;/b&gt;&lt;br/&gt;The Leela Palace, New Delhi — Hybrid PV/Wind/BESS/Pool-PHS Nanogrid Study (Mojumder 2025 + Liu 2022 + Jurasz 2022)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2942;strokeColor=#0F2942;strokeWidth=1.5;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="16" width="1760" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="st1" value="&lt;b&gt;STAGE 1 — Meteorology, Tariff &amp;amp; Hotel Load (01_site_lit_data/)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; NASA POWER / IMD, NDMC/DERC HT ToD (₹9.09/11.36/13.63), 1,572 m² Roof&lt;br/&gt;&lt;b&gt;Tools:&lt;/b&gt; 14-Cat Hotel Synthesis, Erbs/NOCT, Hellmann α=0.28, CEA v20.0 (0.727)&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; 6,184,561 kWh/yr (706 kW Avg, 1,119.83 kW Pk) | ₹75.16M/yr | 4,496 tCO₂/yr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E3A8A;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="100" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="st2" value="&lt;b&gt;STAGE 2 — Pool-PHS Hydraulic Sizing (02_baseline_and_phs/)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; 11th-Fl Pool (25×9×1.2 m, 270 m³), B3 Sump (120 m³), H=40–45 m, 06–22h Lockout&lt;br/&gt;&lt;b&gt;Equations:&lt;/b&gt; E = ρ·g·V·H·η, Colebrook–White (f_D, h_loss), Joukowsky 15 s Ramp (99.67% Cut)&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; Case 1: 6.22 kWh (43.9% RTE) | Case 3: 40.96 kWh (48.1%) vs. CW-TES 209.30 kWh_el (33.7×)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0369A1;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="638" y="100" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="st3" value="&lt;b&gt;STAGE 3 — HOMER Pro / MATLAB 8,760h Optimization (03_ / 08_ / 09_)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; 8,760 h Profiles, PHS Specs, CAPEX/Degradation, Site &amp;amp; Track B (&amp;gt;50% RF) Bounds&lt;br/&gt;&lt;b&gt;Tools:&lt;/b&gt; sim_nanogrid_8760h (DS1–DS3, LF/CC/HPD), PSO/GA/GWO, Exact NSGA-II, MDUP/AHP (DMS 1–4)&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; DS1-HPD ₹1,077.26M (18.4% IRR) | DS3-HPD ₹1,088.72M (11.8% IRR) | Track B &amp;gt;55% RF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1238" y="100" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="st4" value="&lt;b&gt;STAGE 4 — Multi-Rate MATLAB/Simulink Dynamic Validation (04_ / 08_ / 09_)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; init_nanogrid_params.m (194 Params), Peak Day 173, 12-Mode EMS, IEEE 1547/CEA&lt;br/&gt;&lt;b&gt;Solvers:&lt;/b&gt; Slow 24h (T_s=180 s, 480 Steps) + Fast (100 µs / 5 µs) 10 kHz Carrier-SPWM LCL FFT &amp;amp; Islanding&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; V_dc ±1.98% (14.4 ms) | SPWM-LCL TRD 1.649% / THD_v 0.881% (37.39 dB @ 10 kHz; T14 1.13%) | 16/16 Islanding (&amp;lt;375 ms, 0 False) | 8-SS Builder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#5B21B6;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="580" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="st5" value="&lt;b&gt;STAGE 5 — 25-Yr ISO 14040/14044 LCA, Sensitivity &amp;amp; Monte Carlo (05_ / 08_)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; 8,760 h Dispatch, ReCiPe 2016 Midpoints (FU1–FU3), S01–S17 Drivers, 2nd-Life EV BESS&lt;br/&gt;&lt;b&gt;Tools:&lt;/b&gt; Cradle-to-Grave LCA, 92-Run Tornado/Spider, PHS Ablation, 2,000×3 Normal/Beta/Combined MC&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; 392.22 tCO₂e Embodied | CPBT 1.26 yr | 842.35 g/kWh | Top Drivers: Load (₹668.8M), Tariff (₹365.7M)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDFA;strokeColor=#0F766E;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="638" y="580" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="st6" value="&lt;b&gt;STAGE 6 — Automated Verification &amp;amp; Supervisor Sign-Off (07_ / 08_ / 09_)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Inputs:&lt;/b&gt; All Modules (01_–09_), 12 Plots, 3 Vector/draw.io Diagrams, Supervisor Points 1–5&lt;br/&gt;&lt;b&gt;Tools:&lt;/b&gt; Octave 10.3.0 Harness (T01–T15, SYS01–SYS06), Simulink Dry-Run, SHA-256 &amp;amp; Visual/XML QA&lt;br/&gt;&lt;b&gt;Outputs:&lt;/b&gt; 21/21 Octave PASS | 52/52 SHA-256 Locks Intact | 184 Blocks / 286 Signals Verified | Complete Sign-Off" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#065F46;strokeWidth=2;fontColor=#0F172A;fontFamily=Helvetica;fontSize=11;align=left;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1238" y="580" width="524" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="f1" value="8,760 h Profiles" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st1" target="st2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2" value="PHS/TES Params" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st2" target="st3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" value="DS3 / Track B Handoff -&gt; init_nanogrid_params.m" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st3" target="st4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1350" y="496"/>
+              <mxPoint x="210" y="496"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f4" value="Validated Dynamics" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st4" target="st5">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f5" value="LCA + MC Evidence" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st5" target="st6">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb_a" value="Feedback A: Dynamic Constraints -&gt; Sizing" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=2.2;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st4" target="st3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="532"/>
+              <mxPoint x="1500" y="532"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb_b" value="Feedback B: LCA &amp; MC Risk -&gt; NSGA-II / AHP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2.2;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st5" target="st3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="560"/>
+              <mxPoint x="1650" y="560"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb_c1" value="Feedback C: Automated QA Gate (21/21 + 52 SHA-256)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#059669;strokeWidth=2.2;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st6" target="st4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="996"/>
+              <mxPoint x="300" y="996"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb_c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#059669;strokeWidth=2.0;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="st6" target="st5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="996"/>
+              <mxPoint x="900" y="996"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

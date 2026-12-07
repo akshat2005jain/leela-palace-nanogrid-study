@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-07T00:00:00.000Z" agent="LeelaPalace-Nanogrid-Engineering-Suite" version="24.7.17" type="device">
+  <diagram id="leela_sld_01" name="01_Single_Line_Diagram_SLD">
+    <mxGraphModel dx="1800" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b&gt;HIGH-RISE COMMERCIAL BUILDING SINGLE-LINE DIAGRAM (SLD)&lt;/b&gt;&lt;br/&gt;The Leela Palace, New Delhi — DS3 Hybrid AC/DC Nanogrid (IEEE 1547-2018 / CEA / IEC 60617)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2942;strokeColor=#0F2942;strokeWidth=1.5;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="16" width="1760" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="ndmc_ht" value="&lt;b&gt;NDMC 11 kV / 50 Hz HT Feeder&lt;/b&gt;&lt;br/&gt;3-Ph 3-W | 1,200 kVA CD&lt;br/&gt;ToD: ₹9.09 / ₹11.36 / ₹13.63" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#991B1B;strokeWidth=2;fontColor=#7F1D1D;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="100" width="224" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="ht_meter" value="&lt;b&gt;HT Metering CT/PT&lt;/b&gt;&lt;br/&gt;PT: 11 kV/110 V | CT: 100/5 A&lt;br/&gt;0.2s Bi-Dir ToD kVAh Meter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#991B1B;strokeWidth=1.8;fontColor=#7F1D1D;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="184" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="ht_vcb" value="&lt;b&gt;HT VCB (52-HT)&lt;/b&gt;&lt;br/&gt;12 kV / 630 A / 25 kA&lt;br/&gt;Relay: 50/51/50N/51N" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#991B1B;strokeWidth=1.8;fontColor=#7F1D1D;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="100" width="166" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx_n1" value="&lt;b&gt;Step-Down Distribution Transformers T1 &amp;amp; T2&lt;/b&gt;&lt;br/&gt;&lt;b&gt;11 kV / 415 V | 2 × 1,250 kVA (N+1)&lt;/b&gt;&lt;br/&gt;Vector Group: Dyn11 | %Z = 6.0%&lt;br/&gt;Dry-Type | Solidly Grounded Neutral (YN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#0F2942;strokeWidth=2.2;fontColor=#0F2942;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="722" y="96" width="376" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="sts_pcc" value="&lt;b&gt;STS / Motorized PCC Intertie Breaker (CB-PCC)&lt;/b&gt;&lt;br/&gt;Static Transfer Switch + 2,500 A 4P ACB (ANSI 52)&lt;br/&gt;Bidirectional Utility Intertie &amp;amp; Auto Resync" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#0F2942;strokeWidth=2;fontColor=#0F2942;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="688" y="218" width="344" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="relay_1547" value="&lt;b&gt;IEEE 1547-2018 Anti-Islanding &amp;amp; Active Synchronizer&lt;/b&gt;&lt;br/&gt;ROCOF (2.20/0.60 Hz/s, 60 ms) + Phase-Shift (|Δθ|≥5°/SFS) + ΔVUI (≥1.0%)&lt;br/&gt;0.85 pu LVRT Blocker | 80 ms Persist | Clear &amp;lt; 2.0 s (16/16 Pass)&lt;br/&gt;Sync (ANSI 25): Δf≤0.05 Hz, ΔV≤2%, Δθ≤5° | 300 s IEEE / 60 s CEA&lt;br/&gt;Mode M11: Trips CB-SHED in ≤ 60 ms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#4C1D95;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="96" width="628" height="196" as="geometry"/>
+        </mxCell>
+        <mxCell id="bus_415" value="MAIN 415 V / 50 Hz 3-PHASE 4-WIRE PCC &amp;amp; NANOGRID AC BUS  |  Agg. DER = 438.7 kVA (IEEE 1547 0–500 kVA)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0F2942;strokeColor=#0F2942;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;dashed=0;spacing=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="318" width="1728" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="phs_vfd" value="&lt;b&gt;15 kVA 4-Quad Regenerative AFE VFD (CB-PHS 63 A)&lt;/b&gt;&lt;br/&gt;η_vfd = 96% | 15 s Soft Ramp (99.67% Water-Hammer Cut)&lt;br/&gt;06:00–21:59 IST Lockout | Min-Run 15 m / Dwell 5 m" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0369A1;strokeWidth=1.8;fontColor=#0C4A6E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="54" y="396" width="504" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="phs_mach" value="&lt;b&gt;Centrifugal Pump: 11.33 kW (η_p=80%, η_m=92%)&lt;/b&gt;&lt;br/&gt;&lt;b&gt;Reversible PAT Gen: 4.97 kW (η_t=74%, η_g=91% | 43.90% RTE)&lt;/b&gt;&lt;br/&gt;DN150 SS 316L Penstock | H = 40.0 m | Q = 20 L/s | h_loss = 0.7955 m" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=1.8;fontColor=#0C4A6E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="54" y="480" width="504" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="phs_pool" value="&lt;b&gt;Rooftop Swimming Pool (Upper)&lt;/b&gt;&lt;br/&gt;25×9×1.2 m (270 m³) | 90 m³ Usable&lt;br/&gt;Δh = 0.40 m | 6.22 kWh/cycle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;strokeWidth=1.8;fontColor=#0C4A6E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="54" y="574" width="246" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="phs_sump" value="&lt;b&gt;B3 Basement Sump (Lower)&lt;/b&gt;&lt;br/&gt;120 m³ Enclosed Tank (60 m²)&lt;br/&gt;L_pipe = 55 m | f_D = 0.01687" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0369A1;strokeWidth=1.8;fontColor=#0C4A6E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="314" y="574" width="244" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="lcl_filter" value="&lt;b&gt;Damped LCL Harmonic Filter (CB-VSC 800 A)&lt;/b&gt;&lt;br/&gt;L1 = 99.7 µH | L2 = 39.9 µH | Cf = 274.9 µF (Y) | Rd = 0.107 Ω&lt;br/&gt;f_res = 1,798.8 Hz | |H(10 kHz)| = -26.06 dB | TRD 1.13% | THD_v 0.82%" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E40AF;strokeWidth=2;fontColor=#1E3A8A;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="606" y="396" width="504" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="vsc_425" value="&lt;b&gt;425 kVA Bidirectional Interlinking VSC&lt;/b&gt;&lt;br/&gt;415 V AC (50 Hz) ↔ 750 V Common DC Bus&lt;br/&gt;f_sw = 10 kHz SVPWM/SPWM | η = 97% | GFL (PQ) ↔ GFM (V/f Droop)&lt;br/&gt;DDSRF-PLL (193.2 dB 100 Hz Ripple Rejection)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#0F2942;strokeWidth=2.2;fontColor=#0F2942;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="606" y="530" width="504" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="bus_a" value="&lt;b&gt;BUS A: Critical Loads (185 kW)&lt;/b&gt;&lt;br/&gt;CB-CRIT (400 A) | Protected Tier-1&lt;br/&gt;Life-Safety, BMS, IT, Chiller Controls,&lt;br/&gt;Fire Pumps, Cold Storage&lt;br/&gt;Mode M11: Continuously Fed (1.54 h DS3)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2;fontColor=#064E3B;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="396" width="296" height="196" as="geometry"/>
+        </mxCell>
+        <mxCell id="bus_b" value="&lt;b&gt;BUS B: Non-Critical (935 kW Peak)&lt;/b&gt;&lt;br/&gt;Motorized CB-SHED (1,600 A)&lt;br/&gt;Peak 935 kW | Mean 521 kW&lt;br/&gt;Central Chillers, Banquet HVAC, Laundry, Spa&lt;br/&gt;Mode M11: Auto-Shed ≤ 60 ms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;fontColor=#7F1D1D;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1456" y="396" width="308" height="196" as="geometry"/>
+        </mxCell>
+        <mxCell id="dc_cap" value="&lt;b&gt;DC-Link Capacitor Bank: C_dc = 16 mF&lt;/b&gt;&lt;br/&gt;±3% Reg: 727.5–772.5 V | Droop 700–800 V" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.8;fontColor=#92400E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="608" width="296" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="dc_chop" value="&lt;b&gt;Dynamic Braking Chopper: 815 V Active&lt;/b&gt;&lt;br/&gt;HW Trip: 660 V UV / 830 V OV | SPD + GFDI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=1.8;fontColor=#9A3412;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1456" y="608" width="308" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="bus_750" value="750 V COMMON DC BUS  |  C_dc = 16 mF  |  Reg: 727.5–772.5 V (±3%)  |  Braking Chopper: 815 V  |  Trip: 660 / 830 V" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B45309;strokeColor=#B45309;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;dashed=0;spacing=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="684" width="1728" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="pv_boost" value="&lt;b&gt;208.7 kW DC-DC Boost Converter (PV)&lt;/b&gt;&lt;br/&gt;f_sw = 10 kHz | L_pv = 0.380 mH | C_in = 315.5 µF | η = 98.3%&lt;br/&gt;Variable-Step IncCond MPPT (2 ms) + Mode M11 OVC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.8;fontColor=#92400E;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="46" y="754" width="528" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="pv_arr" value="&lt;b&gt;Solar PV Array — 240.13 kWp (Rooftop)&lt;/b&gt;&lt;br/&gt;414 × 580 Wp Jinko TOPCon (JKM580N-72HL4) | 9S × 46P&lt;br/&gt;V_mp = 390.15 V | I_mp = 615.48 A | Cold V_oc = 494.3 V&lt;br/&gt;Yield: 348,202 kWh/yr (5.64% Hotel RF)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;strokeWidth=2;fontColor=#78350F;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="46" y="872" width="528" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="wt_rect" value="&lt;b&gt;Active Rectifier + DC-DC Boost MPPT (Wind)&lt;/b&gt;&lt;br/&gt;K_opt = 1.1979 | Cut-In Hysteresis: 2.70 / 2.30 m/s&lt;br/&gt;15.0 kW Gust Clamp | η_conv = 94.0%" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0D9488;strokeWidth=1.8;fontColor=#115E59;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="626" y="754" width="548" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="wt_pmsg" value="&lt;b&gt;Urban Wind VAWT + Direct-Drive d-q PMSG — 15.0 kW&lt;/b&gt;&lt;br/&gt;3 × 5.0 kW Aeolos-V H-Darrieus VAWT (42 m Hub)&lt;br/&gt;8 Pole Pairs, ψ_f = 0.38 Wb | 0.75× Urban Derating&lt;br/&gt;CF = 6.61% | Annual Yield: 8,691 kWh/yr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDFA;strokeColor=#14B8A6;strokeWidth=2;fontColor=#134E4A;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="626" y="872" width="548" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="bess_pcs" value="&lt;b&gt;200 kW Bidirectional Buck-Boost DC-DC PCS&lt;/b&gt;&lt;br/&gt;f_sw = 10 kHz | L_b = 0.347 mH | η_pcs = 97.0%&lt;br/&gt;Dual-Loop PI (Outer V_dc 750 V ±3%, Inner I_bat) | T04: 1.98%, 14.4 ms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1D4ED8;strokeWidth=1.8;fontColor=#1E3A8A;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1226" y="754" width="528" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="bess_rack" value="&lt;b&gt;LiFePO4 BESS — 400 kWh / 200 kW (512 V)&lt;/b&gt;&lt;br/&gt;160S LiFePO4 (781.25 Ah, 0.5C) | SOC: 15–90% (20% Grid / 15% Isl)&lt;br/&gt;RTE: 92.0% DC / 86.56% AC | PHS Triggers: ≥82% / ≤35% SOC&lt;br/&gt;Rainflow Life: 13.70 yr Fresh (6.85 yr 2nd-Life)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#3B82F6;strokeWidth=2;fontColor=#1E3A8A;fontFamily=Helvetica;fontSize=11;align=center;verticalAlign=middle;dashed=0;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1226" y="872" width="528" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="11 kV" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#991B1B;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ndmc_ht" target="ht_meter">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#991B1B;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ht_meter" target="ht_vcb">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#991B1B;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ht_vcb" target="tx_n1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="415 V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="tx_n1" target="sts_pcc">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sts_pcc" target="bus_415">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="V, f, VUI" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0D9488;strokeWidth=1.8;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sts_pcc" target="relay_1547">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="Trip / Sync" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=1.8;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="relay_1547" target="sts_pcc">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="M11 Shed ≤60ms" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=1.8;dashed=1;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="relay_1547" target="bus_b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="CB-PHS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=2.8;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bus_415" target="phs_vfd">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=2.6;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="phs_vfd" target="phs_mach">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="DN150 (H=40m)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="phs_mach" target="phs_pool">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="20 L/s" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="phs_mach" target="phs_sump">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="CB-VSC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bus_415" target="lcl_filter">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lcl_filter" target="vsc_425">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="750 V DC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.5;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="vsc_425" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="CB-CRIT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bus_415" target="bus_a">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="CB-SHED" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2942;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bus_415" target="bus_b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2.5;dashed=0;startArrow=none;endArrow=none;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dc_cap" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2.5;dashed=0;startArrow=none;endArrow=none;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dc_chop" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pv_arr" target="pv_boost">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="DC-CB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pv_boost" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="3-Ph AC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0D9488;strokeWidth=3;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="wt_pmsg" target="wt_rect">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="DC-CB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.2;dashed=0;startArrow=none;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="wt_rect" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bess_rack" target="bess_pcs">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="DC-CB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=3.2;dashed=0;startArrow=classic;endArrow=classic;fontColor=#334155;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bess_pcs" target="bus_750">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

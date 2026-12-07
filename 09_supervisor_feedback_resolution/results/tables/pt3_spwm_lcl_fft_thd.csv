@@ -1,0 +1,25 @@
+Section,Case_or_Harmonic,Loading_pct,Modulation,I1_rms_A,Raw_PWM_VTHD_pct,PCC_TRD_pct,PCC_THDi_pct,PCC_THDv_pct,Carrier_10kHz_Atten_dB,IEEE1547_Limit_pct,Status,Notes
+Operating_Point_Summary,SPWM_25pct,25.0,SPWM,147.639,71.426,1.6449,6.5769,0.8965,37.39,5.00,PASS,"fs=200 kHz, dt=5 us, f_sw=10 kHz, t_dead=2.0 us, ma=0.9098 (nom 0.9036), f_res=1798.82 Hz, ODE_err=1.5e-07 A"
+Operating_Point_Summary,SPWM_50pct,50.0,SPWM,295.445,70.415,1.6441,3.2866,0.8906,37.39,5.00,PASS,"fs=200 kHz, dt=5 us, f_sw=10 kHz, t_dead=2.0 us, ma=0.9202 (nom 0.9036), f_res=1798.82 Hz, ODE_err=1.5e-07 A"
+Operating_Point_Summary,SPWM_100pct,100.0,SPWM,591.110,67.841,1.6494,1.6484,0.8813,37.39,5.00,PASS,"fs=200 kHz, dt=5 us, f_sw=10 kHz, t_dead=2.0 us, ma=0.9456 (nom 0.9036), f_res=1798.82 Hz, ODE_err=1.5e-07 A"
+Operating_Point_Summary,SVPWM_100pct,100.0,SVPWM,591.284,68.203,1.6470,1.6448,0.8806,37.39,5.00,PASS,"fs=200 kHz, dt=5 us, f_sw=10 kHz, t_dead=2.0 us, ma=0.9456 (nom 0.9036), f_res=1798.82 Hz, ODE_err=1.5e-07 A"
+Operating_Point_Summary,SPWM_100pct_Ideal0us,100.0,SPWM,591.257,67.165,0.0844,0.0082,0.0062,37.39,5.00,PASS,"fs=200 kHz, dt=5 us, f_sw=10 kHz, t_dead=0.0 us, ma=0.9456 (nom 0.9036), f_res=1798.82 Hz, ODE_err=1.5e-07 A"
+Harmonic_Spectrum_100pct,h=02 (100 Hz),100.0,SPWM,0.029,NaN,0.0049,0.0049,0.0004,NaN,1.000,PASS,I_h=0.005% I_rated vs IEEE 1547 Table 26 <=1.000%; V_h=0.000% V1
+Harmonic_Spectrum_100pct,h=03 (150 Hz),100.0,SPWM,0.342,NaN,0.0579,0.0579,0.0113,NaN,4.000,PASS,I_h=0.058% I_rated vs IEEE 1547 Table 26 <=4.000%; V_h=0.011% V1
+Harmonic_Spectrum_100pct,h=04 (200 Hz),100.0,SPWM,0.020,NaN,0.0034,0.0034,0.0007,NaN,2.000,PASS,I_h=0.003% I_rated vs IEEE 1547 Table 26 <=2.000%; V_h=0.001% V1
+Harmonic_Spectrum_100pct,h=05 (250 Hz),100.0,SPWM,8.109,NaN,1.3715,1.3715,0.4428,NaN,4.000,PASS,I_h=1.372% I_rated vs IEEE 1547 Table 26 <=4.000%; V_h=0.443% V1
+Harmonic_Spectrum_100pct,h=07 (350 Hz),100.0,SPWM,4.248,NaN,0.7185,0.7185,0.3244,NaN,4.000,PASS,I_h=0.718% I_rated vs IEEE 1547 Table 26 <=4.000%; V_h=0.324% V1
+Harmonic_Spectrum_100pct,h=11 (550 Hz),100.0,SPWM,1.989,NaN,0.3364,0.3364,0.2389,NaN,2.000,PASS,I_h=0.336% I_rated vs IEEE 1547 Table 26 <=2.000%; V_h=0.239% V1
+Harmonic_Spectrum_100pct,h=13 (650 Hz),100.0,SPWM,1.538,NaN,0.2601,0.2601,0.2181,NaN,2.000,PASS,I_h=0.260% I_rated vs IEEE 1547 Table 26 <=2.000%; V_h=0.218% V1
+Harmonic_Spectrum_100pct,h=17 (850 Hz),100.0,SPWM,1.194,NaN,0.2020,0.2020,0.2213,NaN,1.500,PASS,I_h=0.202% I_rated vs IEEE 1547 Table 26 <=1.500%; V_h=0.221% V1
+Harmonic_Spectrum_100pct,h=19 (950 Hz),100.0,SPWM,1.141,NaN,0.1930,0.1930,0.2365,NaN,1.500,PASS,I_h=0.193% I_rated vs IEEE 1547 Table 26 <=1.500%; V_h=0.237% V1
+Harmonic_Spectrum_100pct,h=23 (1150 Hz),100.0,SPWM,1.345,NaN,0.2275,0.2275,0.3375,NaN,0.600,PASS,I_h=0.227% I_rated vs IEEE 1547 Table 26 <=0.600%; V_h=0.338% V1
+Harmonic_Spectrum_100pct,h=25 (1250 Hz),100.0,SPWM,1.308,NaN,0.2212,0.2212,0.3566,NaN,0.600,PASS,I_h=0.221% I_rated vs IEEE 1547 Table 26 <=0.600%; V_h=0.357% V1
+Harmonic_Spectrum_100pct,h=29 (1450 Hz),100.0,SPWM,0.660,NaN,0.1116,0.1116,0.2089,NaN,0.600,PASS,I_h=0.112% I_rated vs IEEE 1547 Table 26 <=0.600%; V_h=0.209% V1
+Harmonic_Spectrum_100pct,h=31 (1550 Hz),100.0,SPWM,0.415,NaN,0.0701,0.0701,0.1403,NaN,0.600,PASS,I_h=0.070% I_rated vs IEEE 1547 Table 26 <=0.600%; V_h=0.140% V1
+Harmonic_Spectrum_100pct,h=35 (1750 Hz),100.0,SPWM,0.205,NaN,0.0346,0.0346,0.0781,NaN,0.300,PASS,I_h=0.035% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.078% V1
+Harmonic_Spectrum_100pct,h=37 (1850 Hz),100.0,SPWM,0.141,NaN,0.0238,0.0238,0.0567,NaN,0.300,PASS,I_h=0.024% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.057% V1
+Harmonic_Spectrum_100pct,h=41 (2050 Hz),100.0,SPWM,0.089,NaN,0.0150,0.0150,0.0399,NaN,0.300,PASS,I_h=0.015% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.040% V1
+Harmonic_Spectrum_100pct,h=43 (2150 Hz),100.0,SPWM,0.064,NaN,0.0109,0.0109,0.0303,NaN,0.300,PASS,I_h=0.011% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.030% V1
+Harmonic_Spectrum_100pct,h=47 (2350 Hz),100.0,SPWM,0.045,NaN,0.0077,0.0077,0.0232,NaN,0.300,PASS,I_h=0.008% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.023% V1
+Harmonic_Spectrum_100pct,h=49 (2450 Hz),100.0,SPWM,0.037,NaN,0.0062,0.0062,0.0195,NaN,0.300,PASS,I_h=0.006% I_rated vs IEEE 1547 Table 26 <=0.300%; V_h=0.020% V1

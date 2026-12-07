@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1120" width="1800" height="1120">
+  <title>End-to-End 6-Stage Project Workflow Pipeline — Leela Palace Hybrid Nanogrid Study</title>
+  <defs>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0F2942"/></marker>
+  <marker id="arr-ht" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#7F1D1D"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#D97706"/></marker>
+  <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0284C7"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#7C3AED"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0D9488"/></marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#475569"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#DC2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#059669"/></marker>
+  <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1120" fill="#FFFFFF"/>
+  <rect x="14" y="14" width="1772" height="1092" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="14" y="14" width="1772" height="66" rx="6" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+  <rect x="14" y="66" width="1772" height="14" rx="0" fill="#0F2942" stroke="none" stroke-width="0"/>
+  <text x="36" y="44" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="19.5" font-weight="700" fill="#FFFFFF" text-anchor="start">END-TO-END PROJECT WORKFLOW PIPELINE (6-STAGE CLOSED-LOOP METHODOLOGY)</text>
+  <text x="36" y="66" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="12" font-weight="400" fill="#CBD5E1" text-anchor="start">Site Meteorology &amp; Tariff → Pool-PHS Hydraulics → HOMER/MATLAB 8,760 h Optimization → Multi-Rate Simulink Dynamics → 25-Yr LCA &amp; MC → Automated QA</text>
+  <rect x="1366" y="25" width="400" height="44" rx="5" fill="#1E3A5F" stroke="#475569" stroke-width="1"/>
+  <text x="1566" y="43" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#E2E8F0" text-anchor="middle">ALIGNED: MOJUMDER (2025) + LIU (2022) + JURASZ (2022)</text>
+  <text x="1566" y="60" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10" font-weight="700" fill="#86EFAC" text-anchor="middle">21/21 OCTAVE TESTS PASS  |  52/52 SHA-256 LOCKED</text>
+  <rect x="38" y="98" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 46 98 L 554 98 Q 562 98 562 106 L 562 134 L 38 134 L 38 106 Q 38 98 46 98 Z" fill="#1E3A8A"/>
+  <rect x="48" y="105" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="82" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">STAGE 1</text>
+  <text x="126" y="120.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">METEOROLOGY, TARIFF &amp; LOAD</text>
+  <text x="552" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">01_site_lit_data/</text>
+  <rect x="48" y="144" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="56" y="159" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="56" y="176.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• NASA POWER &amp; IMD Safdarjung (28.5801°N, 77.1894°E, 216 m)</text>
+  <text x="56" y="192.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• DERC/NDMC 11 kV HT ToD Tariff (Off ₹9.09 / Norm ₹11.36 / Pk ₹13.63)</text>
+  <text x="56" y="209.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Architectural Dossier: 254 keys, 1,572 m² roof (GCR = 0.68)</text>
+  <rect x="48" y="240" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="56" y="255" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="56" y="272.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 14-Category Luxury Hotel Hourly Load Synthesis (8,760 h)</text>
+  <text x="56" y="288.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Solar Geometry + Erbs Diffuse + NOCT Cell Temp (45°C)</text>
+  <text x="56" y="305.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Hellmann Wind Shear (α=0.28: 2.47 m/s @ 10m → 3.69 m/s @ 42m)</text>
+  <text x="56" y="321.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• CEA v20.0 Grid Emission Factor (0.727 tCO₂/MWh Scope 2)</text>
+  <text x="56" y="338.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 5-Class Epistemic Provenance Tagging &amp; Peer-Ref Verification</text>
+  <rect x="48" y="366" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="56" y="381" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="56" y="398.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Locked 8,760 h Demand: 6,184,561.34 kWh/yr (706.0 kW Avg)</text>
+  <text x="56" y="414.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Peak Load: 1,119.83 kW (Bus A Crit 185 kW / Bus B 935 kW pk)</text>
+  <text x="56" y="431.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Grid-Only Baseline: ₹75.16M/yr Bill | 4,496.18 tCO₂/yr</text>
+  <text x="56" y="447.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Verified Site PV Yield: 348.20 MWh/yr | Wind: 8.69 MWh/yr</text>
+  <rect x="638" y="98" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 646 98 L 1154 98 Q 1162 98 1162 106 L 1162 134 L 638 134 L 638 106 Q 638 98 646 98 Z" fill="#0369A1"/>
+  <rect x="648" y="105" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="682" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">STAGE 2</text>
+  <text x="726" y="120.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">POOL-PHS HYDRAULIC SIZING</text>
+  <text x="1152" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">02_baseline_and_phs/</text>
+  <rect x="648" y="144" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="656" y="159" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="656" y="176.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 11th-Fl Rooftop Infinity Pool: 25 × 9 × 1.2 m (270 m³ static)</text>
+  <text x="656" y="192.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• B3 Basement Balancing Sump: 120 m³ (60 m² plan), H = 40–45 m</text>
+  <text x="656" y="209.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Guest Amenity Lockout Window: 06:00–21:59 IST (Δh ≤ 0.40 m)</text>
+  <rect x="648" y="240" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="656" y="255" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="656" y="272.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Energy Capacity: E = ρ·g·V_use·H_net·η_t / 3.6×10⁶ (kWh/cycle)</text>
+  <text x="656" y="288.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Iterative Colebrook–White Friction (f_D, h_f, h_m, H_pump/H_turb)</text>
+  <text x="656" y="305.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Coupled h_u(t) / h_l(t) Continuity ODE + 15 s VFD Soft-Ramp</text>
+  <text x="656" y="321.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Joukowsky Water-Hammer Surge (126.9 → 0.42 m, 99.67% cut)</text>
+  <text x="656" y="338.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Cross-Benchmark vs. 90 m³ Chilled-Water TES (ΔT=8°C, COP=4)</text>
+  <rect x="648" y="366" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="656" y="381" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="656" y="398.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Case 1 (Locked): 90 m³, 40 m, DN150 → 6.2157 kWh | 43.90% RTE</text>
+  <text x="656" y="414.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Case 2 (Bal Tank): 25 m³, 38 m → 1.481 kWh | 35.97% RTE</text>
+  <text x="656" y="431.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Case 3 (Multi-Tank): 500 m³, 45 m → 40.962 kWh | 48.06% RTE</text>
+  <text x="656" y="447.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• CW-TES Benchmark: 209.30 kWh_el (= 33.67× Case 1 Pool-PHS)</text>
+  <rect x="1238" y="98" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 1246 98 L 1754 98 Q 1762 98 1762 106 L 1762 134 L 1238 134 L 1238 106 Q 1238 98 1246 98 Z" fill="#B45309"/>
+  <rect x="1248" y="105" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="1282" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="middle">STAGE 3</text>
+  <text x="1326" y="120.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">HOMER / MATLAB 8,760h OPT</text>
+  <text x="1752" y="120" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">03_ / 08_ / 09_</text>
+  <rect x="1248" y="144" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="1256" y="159" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="1256" y="176.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Stage 1 8,760 h Profiles + Stage 2 Pool-PHS Hydraulic Specs</text>
+  <text x="1256" y="192.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Component CAPEX, O&amp;M, Replacement, Rainflow BESS Degradation</text>
+  <text x="1256" y="209.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Search Bounds: Site-Capped (DS1–DS3) &amp; Track B (&gt;50% RF)</text>
+  <rect x="1248" y="240" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="1256" y="255" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="1256" y="272.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• sim_nanogrid_8760h: 10 Architectures (LF / CC / HPD / Storage-1st)</text>
+  <text x="1256" y="288.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 3×3 ToU (No/Current/Shifted) × Storage Priority (BESS/PHS/Split)</text>
+  <text x="1256" y="305.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Pure-.m Metaheuristics: PSO vs. GA vs. GWO (Exact 8,760 h Eval)</text>
+  <text x="1256" y="321.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Multi-Objective NSGA-II (Min NPC vs. Min CO₂ vs. Grid STD)</text>
+  <text x="1256" y="338.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• MDUP Utopia Point &amp; Saaty AHP Stakeholder DMS 1–4 (CR ≤ 0.0011)</text>
+  <rect x="1248" y="366" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="1256" y="381" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="1256" y="398.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• DS1-HPD (Site Opt): ₹1,077.26M NPC | 18.43% IRR | 5.16 yr SPP</text>
+  <text x="1256" y="414.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• DS3-HPD (Locked): ₹1,088.72M NPC | 11.80% IRR | 7.43 yr SPP</text>
+  <text x="1256" y="431.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Track B (&gt;50% RF): Open-Access/BIPV/Carport + Scaled BESS &gt;55% RF</text>
+  <text x="1256" y="447.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• CSV Benchmark Parity: ≤ 0.0004% Error across all 10 Archs</text>
+  <line x1="562" y1="284" x2="636" y2="284" stroke="#0F2942" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <text x="600" y="272" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#0F2942" text-anchor="middle">8,760 h</text>
+  <text x="600" y="302" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.2" font-weight="400" fill="#475569" text-anchor="middle">Profiles</text>
+  <line x1="1162" y1="284" x2="1236" y2="284" stroke="#0F2942" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <text x="1200" y="272" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#0F2942" text-anchor="middle">PHS/TES</text>
+  <text x="1200" y="302" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.2" font-weight="400" fill="#475569" text-anchor="middle">Params</text>
+  <path d="M 1350 470 L 1350 496 L 210 496 L 210 580" fill="none" stroke="#0F2942" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-navy)"/>
+  <rect x="516" y="486" width="560" height="20" rx="4" fill="#0F2942"/>
+  <text x="796.0" y="499.456" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">FORWARD HANDOFF: Optimal DS3 Sizing &amp; Dispatch → init_nanogrid_params.m</text>
+  <path d="M 420 582 L 420 532 L 1500 532 L 1500 472" fill="none" stroke="#7C3AED" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+  <rect x="592" y="522" width="476" height="20" rx="4" fill="#7C3AED"/>
+  <text x="830.0" y="535.384" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">FEEDBACK A: Dynamic V_dc / THD / Islanding &amp; PHS Bounds → Sizing</text>
+  <path d="M 900 582 L 900 560 L 1650 560 L 1650 472" fill="none" stroke="#D97706" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arr-amber)"/>
+  <rect x="1020" y="550" width="496" height="20" rx="4" fill="#D97706"/>
+  <text x="1268.0" y="563.384" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">FEEDBACK B: LCA Intensity, S01–S17 Tornado &amp; MC Risk → NSGA-II / AHP</text>
+  <rect x="38" y="582" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 46 582 L 554 582 Q 562 582 562 590 L 562 618 L 38 618 L 38 590 Q 38 582 46 582 Z" fill="#5B21B6"/>
+  <rect x="48" y="589" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="82" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5B21B6" text-anchor="middle">STAGE 4</text>
+  <text x="126" y="604.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">MULTI-RATE SIMULINK DYNAMICS</text>
+  <text x="552" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">04_ / 08_ / 09_</text>
+  <rect x="48" y="628" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="56" y="643" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="56" y="660.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Locked init_nanogrid_params.m (194 Params) + Day 173 (Jun 22)</text>
+  <text x="56" y="676.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 12-Mode EMS Decision Table (M01–M12) + 16 Islanding Cases</text>
+  <text x="56" y="693.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• IEEE 1547-2018 (Table 5, Table 26, Cl. 8.1) &amp; CEA Grid Codes</text>
+  <rect x="48" y="724" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="56" y="739" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="56" y="756.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Slow Real-Clock: 24 h (86,400 s), T_s = 180 s (480 Steps) EMS+PHS</text>
+  <text x="56" y="772.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Fast Transient: T_s = 100 µs (10 kHz) &amp; 5 µs (200 kHz) Switching</text>
+  <text x="56" y="789.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Genuine 10 kHz Carrier-SPWM + LCL ODE → 10-Cycle FFT (IEC 61000)</text>
+  <text x="56" y="805.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Hybrid Islanding: ROCOF + Phase-Shift/SFS + ΔVUI + 0.85 pu LVRT</text>
+  <text x="56" y="822.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Programmatic Simulink Builders (SS1–SS8, 184 Blks, 24h Ts=180s)</text>
+  <rect x="48" y="850" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="56" y="865" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="56" y="882.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• DC Bus Reg (T04): ±1.98% (14.4 ms) | DDSRF-PLL: 193.2 dB Rej.</text>
+  <text x="56" y="898.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• SPWM-LCL (SUP04): TRD 1.649% | THD_v 0.881% | 37.39 dB (T14: 1.13%)</text>
+  <text x="56" y="915.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Islanding: 16/16 Match, &lt;375 ms (&lt;2.0 s), 0/6 False, 72.7% NDZ Cut</text>
+  <text x="56" y="931.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Conservation: |DC/AC/Q Res| = 5.68e-14 | Active Pool h_u(t) Cycling</text>
+  <rect x="638" y="582" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 646 582 L 1154 582 Q 1162 582 1162 590 L 1162 618 L 638 618 L 638 590 Q 638 582 646 582 Z" fill="#0F766E"/>
+  <rect x="648" y="589" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="682" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">STAGE 5</text>
+  <text x="726" y="604.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">25-YR LCA, SENSITIVITY &amp; MC</text>
+  <text x="1152" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">05_ / 08_</text>
+  <rect x="648" y="628" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="656" y="643" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="656" y="660.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Stage 3 Annual Energy Flows + Component Replacement Schedules</text>
+  <text x="656" y="676.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• ISO 14040/14044 &amp; ReCiPe 2016 Midpoint Factors (FU1–FU3)</text>
+  <text x="656" y="693.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 17 Parametric Drivers (S01–S17) + 2nd-Life EV BESS Multipliers</text>
+  <rect x="648" y="724" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="656" y="739" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="656" y="756.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 25-Yr Cradle-to-Grave LCA (Raw Mat., Mfg, Transport, O&amp;M, EoL)</text>
+  <text x="656" y="772.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 92-Run One-at-a-Time Tornado &amp; Spider Elasticity Sweeps</text>
+  <text x="656" y="789.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 6-Case Pool-PHS Ablation &amp; 2D Tariff × FiT LCOE Surface</text>
+  <text x="656" y="805.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 2,000 × 3 Monte Carlo Uncertainty (Normal / Beta / Combined)</text>
+  <text x="656" y="822.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Full 8,760 h Cross-Check Audit of Monte Carlo Surrogate (&lt;0.01%)</text>
+  <rect x="648" y="850" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="656" y="865" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="656" y="882.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• DS3 Net Embodied GHG: 392.22 tCO₂e | CPBT = 1.26 yr | 842.35 g/kWh</text>
+  <text x="656" y="898.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Storage FU3: Pool-PHS C1 = 13.8× LFP BESS = 61.8× CW-TES</text>
+  <text x="656" y="915.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Top Tornado Drivers: S03 Load (₹668.8M), S04 Tariff (₹365.7M)</text>
+  <text x="656" y="931.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Monte Carlo [P5, P95] NPC &amp; LCOE Risk Bands + 2nd-Life 6.85 yr</text>
+  <rect x="1238" y="582" width="524" height="372" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <path d="M 1246 582 L 1754 582 Q 1762 582 1762 590 L 1762 618 L 1238 618 L 1238 590 Q 1238 582 1246 582 Z" fill="#065F46"/>
+  <rect x="1248" y="589" width="68" height="22" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="1282" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#065F46" text-anchor="middle">STAGE 6</text>
+  <text x="1326" y="604.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11.6" font-weight="700" fill="#FFFFFF" text-anchor="start">AUTOMATED QA &amp; SIGN-OFF</text>
+  <text x="1752" y="604" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.4" font-weight="600" fill="#E2E8F0" text-anchor="end">07_ / 08_ / 09_</text>
+  <rect x="1248" y="628" width="504" height="88" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="1256" y="643" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#334155" text-anchor="start">INPUTS</text>
+  <text x="1256" y="660.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• All Locked Datasets (01_–07_), 30 .m Scripts (08_), &amp; Suite (09_)</text>
+  <text x="1256" y="676.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 12 MATLAB/Octave Figures + 3 Vector/draw.io System Diagrams</text>
+  <text x="1256" y="693.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Supervisor Feedback Points 1–5 &amp; Independent Peer Audit Rules</text>
+  <rect x="1248" y="724" width="504" height="118" rx="5" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="1256" y="739" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#92400E" text-anchor="start">EQUATIONS / TOOLS / SOLVERS</text>
+  <text x="1256" y="756.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• GNU Octave 10.3.0 Master Harness (T01–T15 + SYS01–SYS06)</text>
+  <text x="1256" y="772.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Simulink Dry-Run Verifier (Topology, 194 Params, 21 Embedded Fcns)</text>
+  <text x="1256" y="789.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Cryptographic SHA-256 Integrity Check across 52 Locked Files</text>
+  <text x="1256" y="805.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Visual PNG Inspection (Zero Clipping) + XML Schema Validation</text>
+  <text x="1256" y="822.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Strict Epistemic Tagging (executed_in_simulink = false Disclosed)</text>
+  <rect x="1248" y="850" width="504" height="102" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+  <text x="1256" y="865" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#065F46" text-anchor="start">VERIFIED OUTPUTS</text>
+  <text x="1256" y="882.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 21 / 21 Automated Octave Tests PASS (0 Warnings, &lt;0.006% Err)</text>
+  <text x="1256" y="898.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 52 / 52 SHA-256 Locks 100% Untouched (01_–08_ Clean)</text>
+  <text x="1256" y="915.0" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• 8/8 Simulink Subsystems Verified (184 Blocks, 286 Signals)</text>
+  <text x="1256" y="931.5" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.0" font-weight="400" fill="#0F172A" text-anchor="start">• Complete Supervisor Resolution Package (09_) Signed Off</text>
+  <line x1="562" y1="768" x2="636" y2="768" stroke="#0F2942" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <text x="600" y="756" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#0F2942" text-anchor="middle">Validated</text>
+  <text x="600" y="786" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.2" font-weight="400" fill="#475569" text-anchor="middle">Dynamics</text>
+  <line x1="1162" y1="768" x2="1236" y2="768" stroke="#0F2942" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <text x="1200" y="756" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.2" font-weight="700" fill="#0F2942" text-anchor="middle">LCA + MC</text>
+  <text x="1200" y="786" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.2" font-weight="400" fill="#475569" text-anchor="middle">Evidence</text>
+  <path d="M 1500 954 L 1500 996 L 300 996 L 300 956" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <line x1="900" y1="996" x2="900" y2="956" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <rect x="565" y="985" width="670" height="22" rx="4" fill="#059669"/>
+  <text x="900.0" y="999.528" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="9.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">FEEDBACK C — AUTOMATED QA GATE: 21/21 Octave Tests + 52/52 SHA-256 Locks + Visual/XML Audit</text>
+  <rect x="38" y="1028" width="1724" height="62" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="56" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="11" font-weight="700" fill="#0F2942" text-anchor="start">PIPELINE LEGEND:</text>
+  <line x1="194" y1="1050" x2="228" y2="1050" stroke="#0F2942" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arr-navy)"/>
+  <text x="236" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">Forward Engineering Data / Model Handoff</text>
+  <line x1="536" y1="1050" x2="570" y2="1050" stroke="#7C3AED" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+  <text x="578" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">Feedback A: Dynamic Constraints → Sizing</text>
+  <line x1="884" y1="1050" x2="918" y2="1050" stroke="#D97706" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="6,4" marker-end="url(#arr-amber)"/>
+  <text x="926" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">Feedback B: LCA &amp; MC Risk → Pareto/AHP</text>
+  <line x1="1240" y1="1050" x2="1274" y2="1050" stroke="#059669" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <text x="1282" y="1054" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">Feedback C: Automated Verification Gate</text>
+  <text x="56" y="1078" font-family="'SF Mono', 'Menlo', 'Consolas', monospace" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">EPISTEMIC TRANSPARENCY:  All 8,760 h, Dynamic ODE, Carrier-SPWM FFT, LCA, Sensitivity &amp; Metaheuristic results live-executed in GNU Octave 10.3.0; MATLAB R2022b+ Simulink .slx builder verified via dry-run (executed_in_simulink = false).</text>
+</svg>

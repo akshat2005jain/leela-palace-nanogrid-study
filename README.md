@@ -27,6 +27,7 @@ A complete, reproducible, independently verified techno-economic, control/island
 | [`06_research_paper/`](06_research_paper/) | Complete 32-section manuscript ([`Research_Paper_Complete.md`](06_research_paper/Research_Paper_Complete.md)), 25-item [`Reproducibility_Package_and_Tables.md`](06_research_paper/Reproducibility_Package_and_Tables.md), 6-category [`Data_Classification_Audit.md`](06_research_paper/Data_Classification_Audit.md), [`verify_paper_integrity.py`](06_research_paper/verify_paper_integrity.py), and single-folder [`csv_deliverables/`](06_research_paper/csv_deliverables/) bundle (all 15 CSVs). |
 | [`07_verification/`](07_verification/) | Independent audit report ([`verification_report.md`](07_verification/verification_report.md), `7/7 PASS`, `0` errors) and reproducible verification scripts. |
 | [`08_matlab_nanogrid_suite/`](08_matlab_nanogrid_suite/) | Complete MATLAB R2022b+ / GNU Octave 10.3.0 integrated PV + Wind VAWT + LiFePO₄ BESS + Swimming-Pool PHS suite: dynamic ODE/control/islanding subsystems (`T01`–`T15`), 8,760h techno-economic/LCA/Monte Carlo/PSO-GA-GWO-NSGA-II-AHP studies, programmatic 8-subsystem Simulink `.slx` builder (`dry_run` live-verified), 6 CSV tables, `.mat` bundle, and 12 publication-quality PNG figures ([`08_matlab_nanogrid_suite/README.md`](08_matlab_nanogrid_suite/README.md)). |
+| [`09_supervisor_feedback_resolution/`](09_supervisor_feedback_resolution/) | Complete 5-point supervisor feedback resolution package (`5/5 PASS` live-verified in GNU Octave 10.3.0): HOMER `>50%` RF pathways & `LF_STORAGE_FIRST` EMS, exact Colebrook–White Pool-PHS sizing & constant-50%-SOC A/B fix, true `24 h` (`86,400 s, Ts = 180 s`) real-clock dynamic validation + `10 kHz` IEEE 1547 islanding + genuine `10 kHz` carrier-SPWM/LCL 10-cycle FFT (`TRD = 1.649%`), programmatic `24 h` Simulink builder (`dry_run` verified, `executed_in_simulink = false`), publication-grade SLD/Architecture/Workflow diagrams (`.svg`, 300-DPI `.png`, editable `.drawio` + Visio/Lucidchart spec), 3-pillar literature alignment (`Mojumder 2025`, `Liu 2022`, `Jurasz 2022`), and compiled [`Supervisor_Feedback_Resolution_Report.pdf`](09_supervisor_feedback_resolution/Supervisor_Feedback_Resolution_Report.pdf) ([`09_supervisor_feedback_resolution/README.md`](09_supervisor_feedback_resolution/README.md)). |
 
 ---
 
@@ -58,3 +59,11 @@ octave-cli --no-gui --quiet --eval "addpath('08_matlab_nanogrid_suite'); startup
 octave-cli --no-gui --quiet --eval "addpath('08_matlab_nanogrid_suite'); startup_nanogrid(true); generate_all_matlab_plots();"
 ```
 See [`08_matlab_nanogrid_suite/README.md`](08_matlab_nanogrid_suite/README.md) for full MATLAB R2022b+ and programmatic Simulink `.slx` builder instructions.
+
+## Reproducing Supervisor Feedback Verification (`09_supervisor_feedback_resolution/`)
+
+```bash
+# Run all 5 supervisor feedback checks (5/5 PASS) and export supervisor_checks_summary.csv
+octave-cli --no-gui --quiet --eval "addpath('09_supervisor_feedback_resolution/matlab'); run_all_supervisor_checks();"
+```
+See [`09_supervisor_feedback_resolution/README.md`](09_supervisor_feedback_resolution/README.md) and [`Supervisor_Feedback_Resolution_Report.pdf`](09_supervisor_feedback_resolution/Supervisor_Feedback_Resolution_Report.pdf) for complete Point 1–5 documentation, editable `.drawio`/Visio diagrams, and verified literature alignment.
